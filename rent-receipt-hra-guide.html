@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    if (window.location.pathname.endsWith('.html')) {
+      var cleanPath = window.location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '') || '/';
+      window.history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
+    }
+  </script>
+  <!-- Google tag (gtag.js) - Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L1T8R48M8S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L1T8R48M8S');
+  </script>
+  <!-- Google AdSense Verification & Auto Ads -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7466295087407962" crossorigin="anonymous"></script>
+
+  <title>House Rent Receipt & HRA Exemption Guide – Section 10(13A) IT Act | UPIBillMaker.com</title>
+  <meta name="description" content="Complete guide to claiming HRA tax exemption under Section 10(13A) of the Income Tax Act. Learn revenue stamp rules, Landlord PAN requirements, Form 12BB filing, and calculation rules.">
+  <link rel="canonical" href="https://upibillmaker.com/rent-receipt-hra-guide">
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="House Rent Receipt & HRA Exemption Guide – Section 10(13A)">
+  <meta property="og:description" content="How to maximize your House Rent Allowance (HRA) tax deduction under Income Tax Section 10(13A). Revenue stamp rules, Landlord PAN mandate, and calculator.">
+  <meta property="og:image" content="https://upibillmaker.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Tailwind CSS & Lucide Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/share.js?v=2.2"></script>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, .font-heading { font-family: 'Outfit', sans-serif; }
+  </style>
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "House Rent Receipt & HRA Exemption Guide – Section 10(13A) IT Act",
+    "description": "Step-by-step blueprint for salaried employees in India to claim HRA tax exemption. Mandatory revenue stamps, landlord PAN rules, and calculations.",
+    "author": {
+      "@type": "Organization",
+      "name": "UPIBillMaker Tax Research Wing"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "UPIBillMaker",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://upibillmaker.com/favicon.png"
+      }
+    },
+    "datePublished": "2026-10-16",
+    "dateModified": "2026-11-20"
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen">
+
+  <!-- Header (Sticky on Mobile & Desktop) -->
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 no-print shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="/" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-md shadow-emerald-600/20 flex-shrink-0">
+          <i data-lucide="qr-code" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="font-heading font-extrabold text-xl text-slate-900 tracking-tight">
+            UPI<span class="text-emerald-600">BillMaker</span>
+          </span>
+          <p class="text-[9.5px] sm:text-[11px] text-slate-500 font-medium -mt-0.5 sm:-mt-1 block leading-tight">Free GST & Non-GST Invoice Maker</p>
+        </div>
+      </a>
+
+      <!-- Clean Minimal Nav Links -->
+      <nav class="hidden md:flex items-center gap-2 text-xs font-semibold text-slate-700">
+        <a href="/" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+          <i data-lucide="receipt" class="w-4 h-4 text-emerald-600"></i>
+          <span>Invoice Maker</span>
+        </a>
+        <a href="scanner-maker" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-purple-50 hover:text-purple-700 font-semibold flex items-center gap-1.5 transition-colors">
+          <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i>
+          <span>UPI Standee Maker</span>
+        </a>
+        
+        <!-- Clean Templates Dropdown -->
+        <div class="relative group">
+          <button type="button" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors cursor-pointer">
+            <i data-lucide="layout-grid" class="w-4 h-4 text-slate-500"></i>
+            <span>All Templates</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform"></i>
+          </button>
+          <div class="absolute left-0 top-full pt-1.5 w-60 hidden group-hover:block z-50">
+            <div class="bg-white rounded-xl shadow-xl border border-slate-200 py-2 text-xs space-y-0.5">
+              <a href="/" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="shopping-bag" class="w-4 h-4 text-emerald-600"></i>
+                Retail & General GST Bill
+              </a>
+              <a href="medical-bill" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-teal-50 hover:text-teal-700 font-medium transition-colors">
+                <i data-lucide="activity" class="w-4 h-4 text-teal-600"></i>
+                Pharmacy & Medical Bill
+              </a>
+              <a href="restaurant-bill" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-orange-50 hover:text-orange-700 font-medium transition-colors">
+                <i data-lucide="utensils" class="w-4 h-4 text-orange-600"></i>
+                Restaurant / Cafe Food Bill
+              </a>
+              <a href="hotel-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700 font-medium transition-colors">
+                <i data-lucide="hotel" class="w-4 h-4 text-indigo-600"></i>
+                Hotel & Homestay Receipt
+              </a>
+              <a href="rent-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="home" class="w-4 h-4 text-emerald-600"></i>
+                House Rent Receipt (HRA)
+              </a>
+              <a href="tuition-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-blue-50 hover:text-blue-700 font-medium transition-colors">
+                <i data-lucide="graduation-cap" class="w-4 h-4 text-blue-600"></i>
+                Coaching / Tuition Fee
+              </a>
+              <div class="border-t border-slate-100 my-1"></div>
+              <a href="scanner-maker" class="flex items-center gap-2.5 px-3.5 py-2 text-purple-700 hover:bg-purple-50 font-medium transition-colors">
+                <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i>
+                UPI Standee & Sticker Maker
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="gst-invoicing-guide" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+          <i data-lucide="book-open" class="w-4 h-4 text-emerald-600"></i>
+          <span>GST Guides</span>
+        </a>
+
+        <a href="/#faq" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+          <i data-lucide="help-circle" class="w-4 h-4 text-slate-500"></i>
+          <span>FAQs</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- Website Share Button -->
+        <button type="button" onclick="shareWebsite()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg transition-colors cursor-pointer shadow-2xs" title="Share UPI Bill Maker with friends & businesses">
+          <i data-lucide="share-2" class="w-3.5 h-3.5 text-emerald-600"></i>
+          <span>Share</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10">
+    
+    <!-- Breadcrumbs -->
+    <nav class="flex items-center gap-2 text-xs text-slate-500" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-emerald-700 transition-colors">Home</a>
+      <span>/</span>
+      <a href="gst-invoicing-guide" class="hover:text-emerald-700 transition-colors">Guides</a>
+      <span>/</span>
+      <span class="text-slate-800 font-medium">HRA Rent Receipt Guide</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="space-y-4 border-b border-slate-200 pb-8">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200">
+          <i data-lucide="home" class="w-3.5 h-3.5 text-emerald-600"></i>
+          <span>Income Tax Exemption Masterclass</span>
+        </span>
+        <span class="text-xs text-slate-400">Updated for FY 2026-27</span>
+      </div>
+
+      <h1 class="font-heading text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        House Rent Receipt & HRA Exemption Guide: Section 10(13A), Landlord PAN & Stamp Rules
+      </h1>
+      
+      <p class="text-base text-slate-600 leading-relaxed">
+        If you are a salaried employee living in rented accommodation, claiming House Rent Allowance (HRA) exemption under Section 10(13A) of the Income Tax Act can significantly reduce your income tax liability. Here is the authoritative guide to valid rent receipts, landlord PAN requirements, revenue stamp mandates, and Form 12BB filing.
+      </p>
+
+      <div class="flex items-center gap-4 text-xs text-slate-500 pt-2">
+        <span>By <strong>Direct Tax & Payroll Experts</strong></span>
+        <span>•</span>
+        <span>Reading Time: 8 Mins</span>
+        <span>•</span>
+        <a href="rent-receipt" class="text-emerald-700 font-bold hover:underline inline-flex items-center gap-1">
+          <span>Generate Free Rent Receipt</span>
+          <i data-lucide="arrow-right" class="w-3 h-3"></i>
+        </a>
+      </div>
+    </header>
+
+    <!-- Article Body -->
+    <article class="space-y-8 text-sm sm:text-base text-slate-700 leading-relaxed">
+
+      <!-- Section 1: HRA Formula -->
+      <section class="space-y-4">
+        <h2 class="font-heading text-2xl font-bold text-slate-900 flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-sm font-bold">1</span>
+          <span>How is HRA Exemption Calculated under Rule 2A?</span>
+        </h2>
+        <p>
+          Under Rule 2A of the Income Tax Rules, the amount of HRA exempt from taxable salary is the <strong>minimum of the following three amounts</strong>:
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+          <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
+            <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs">A</span>
+            <h3 class="font-bold text-slate-900 text-xs sm:text-sm">Actual HRA Received</h3>
+            <p class="text-xs text-slate-500">
+              The exact total House Rent Allowance component received from your employer as specified on your monthly salary slip.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
+            <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs">B</span>
+            <h3 class="font-bold text-slate-900 text-xs sm:text-sm">50% or 40% of Salary</h3>
+            <p class="text-xs text-slate-500">
+              <strong>50% of Basic Salary + DA</strong> for metro cities (Delhi, Mumbai, Kolkata, Chennai) or <strong>40% of Basic Salary + DA</strong> for non-metro cities.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-xs space-y-2">
+            <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs">C</span>
+            <h3 class="font-bold text-slate-900 text-xs sm:text-sm">Actual Rent Paid - 10% Salary</h3>
+            <p class="text-xs text-slate-500">
+              The actual rent paid during the relevant financial year minus 10% of your annual Basic Salary + Dearness Allowance.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200 text-xs sm:text-sm text-emerald-950">
+          <strong>Note on New Tax Regime vs Old Tax Regime:</strong> HRA exemption under Section 10(13A) is available <strong>only under the Old Tax Regime</strong>. Under the New Tax Regime (Section 115BAC), HRA deductions cannot be claimed.
+        </div>
+      </section>
+
+      <!-- Section 2: Statutory Rules & Revenue Stamp -->
+      <section class="space-y-4">
+        <h2 class="font-heading text-2xl font-bold text-slate-900 flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-sm font-bold">2</span>
+          <span>When is a ₹1 Revenue Stamp Legally Mandatory?</span>
+        </h2>
+        <p>
+          Under Schedule I of the Indian Stamp Act, 1899, a <strong>₹1 Revenue Stamp</strong> is mandatory if:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-xs sm:text-sm">
+          <li><strong>Cash Rent Payments Exceeding ₹5,000:</strong> If you pay rent in physical cash exceeding ₹5,000 per month, the landlord must sign across a red ₹1 revenue stamp affixed on the receipt.</li>
+          <li><strong>Digital / Online Bank Transfers (UPI, NEFT, RTGS):</strong> If rent is paid electronically directly into the landlord's bank account, a revenue stamp is <strong>not legally mandatory</strong>, provided the transaction reference number (UTR) is recorded on the rent receipt and matches your bank statement.</li>
+        </ul>
+      </section>
+
+      <!-- Section 3: Landlord PAN Rule -->
+      <section class="space-y-4">
+        <h2 class="font-heading text-2xl font-bold text-slate-900 flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-sm font-bold">3</span>
+          <span>Landlord PAN Requirement for Rent Exceeding ₹1,00,000 per Year</span>
+        </h2>
+        <p>
+          Under CBDT Circular No. 08/2013 and Rule 26C of the Income Tax Rules, if the total annual rent paid by an employee exceeds <strong>₹1,00,000 (i.e. more than ₹8,333 per month)</strong>, reporting the <strong>Permanent Account Number (PAN) of the landlord</strong> is legally mandatory in Form 12BB.
+        </p>
+        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200 text-xs sm:text-sm text-amber-950 space-y-1">
+          <p><strong>What if the Landlord Does Not Have a PAN?</strong></p>
+          <p>The landlord must provide a signed declaration in <strong>Form 60</strong> stating they do not hold a PAN, along with their full name, permanent residential address, and identity proof.</p>
+        </div>
+      </section>
+
+      <!-- Section 4: Mandatory Information Checklist -->
+      <section class="space-y-4 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-xs">
+        <h2 class="font-heading text-xl sm:text-2xl font-bold text-slate-900">
+          The 7 Mandatory Components of a Valid Rent Receipt
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm pt-2">
+          <div class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Tenant Name:</strong> Full legal name matching the employer's payroll records.</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Landlord Name & PAN:</strong> Property owner's legal name and 10-digit PAN.</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Complete Rented Property Address:</strong> Flat/house number, street, city, pin code.</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Rental Period:</strong> Specific calendar month(s) for which the rent is paid.</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Amount Paid (Figures & Words):</strong> Exact monthly rental sum.</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Payment Mode & Reference:</strong> Cash, UPI ID, or NEFT/Cheque reference.</span>
+          </div>
+          <div class="flex items-start gap-2 md:col-span-2">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <span><strong>Landlord Signature:</strong> Original or digital signature of the property owner.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Paying Rent to Parents -->
+      <section class="space-y-4">
+        <h2 class="font-heading text-2xl font-bold text-slate-900 flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-sm font-bold">4</span>
+          <span>Can You Legally Claim HRA by Paying Rent to Parents?</span>
+        </h2>
+        <p>
+          <strong>Yes, absolutely.</strong> Paying rent to your parents and claiming HRA is 100% legal under Income Tax statutes, subject to three strict conditions:
+        </p>
+        <ol class="list-decimal pl-6 space-y-2 text-xs sm:text-sm">
+          <li><strong>Parents Must Own the Property:</strong> The house must be legally registered in your parents' name (you cannot be a co-owner).</li>
+          <li><strong>Parents Must Report Rental Income:</strong> Your parents must declare the rental income received from you under <em>"Income from House Property"</em> in their annual Income Tax Return (ITR).</li>
+          <li><strong>Maintain Regular Bank Transfer Proof:</strong> Transfer rent via bank account or UPI every month rather than arbitrary lump-sum cash adjustments, and generate monthly signed rent receipts.</li>
+        </ol>
+      </section>
+
+      <!-- CTA Box -->
+      <div class="bg-gradient-to-r from-emerald-600 to-teal-700 rounded-2xl p-6 sm:p-8 text-white space-y-4 shadow-lg">
+        <h3 class="font-heading text-xl sm:text-2xl font-bold">Generate Section 10(13A) Compliant Rent Receipts Instantly</h3>
+        <p class="text-xs sm:text-sm text-emerald-100 leading-relaxed max-w-2xl">
+          Don't risk tax rejection or HR queries. Generate professional, verified monthly or annual house rent receipts with landlord PAN declaration, revenue stamp box, and instant PDF download.
+        </p>
+        <div class="pt-2">
+          <a href="rent-receipt" class="px-6 py-3 rounded-xl bg-white text-emerald-800 font-bold text-xs sm:text-sm shadow-md hover:bg-emerald-50 transition-all inline-flex items-center gap-2">
+            <i data-lucide="home" class="w-4 h-4 text-emerald-600"></i>
+            <span>Create Free HRA Rent Receipt</span>
+          </a>
+        </div>
+      </div>
+
+    </article>
+
+  </main>
+
+  <!-- Universal Standardized Footer -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-12 border-t border-slate-800 no-print mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-8">
+        <!-- Col 1: Brand & Security -->
+        <div class="space-y-3 md:col-span-1">
+          <div class="flex items-center gap-2 text-white font-heading font-extrabold text-lg">
+            <div class="w-7 h-7 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
+              <i data-lucide="qr-code" class="w-4 h-4"></i>
+            </div>
+            <span>UPI<span class="text-emerald-500">BillMaker</span></span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            India's leading 100% free, client-side digital billing platform with auto-pay UPI QR codes.
+          </p>
+          <div class="pt-1">
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10px] font-semibold bg-emerald-950/60 text-emerald-400 border border-emerald-800/50">
+              <i data-lucide="shield-check" class="w-3 h-3 text-emerald-400"></i>
+              <span>Zero Server Storage</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Col 2: Billing Generators -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Billing Tools</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-white transition-colors">Shop & GST Tax Invoice</a></li>
+            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee & QR Maker</a></li>
+            <li><a href="medical-bill" class="hover:text-white transition-colors">Pharmacy & Medical Bill</a></li>
+            <li><a href="restaurant-bill" class="hover:text-white transition-colors">Restaurant & Cafe Slip</a></li>
+            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel & Stay Folio</a></li>
+            <li><a href="rent-receipt" class="hover:text-white transition-colors">House Rent Receipt (HRA)</a></li>
+            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition & Coaching Slip</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Compliance & Guides -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Invoicing Guides</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="gst-invoicing-guide" class="hover:text-white transition-colors">GST Invoicing Rules 2026</a></li>
+            <li><a href="kacha-vs-pakka-bill" class="hover:text-white transition-colors">Kacha vs Pakka Bill Legal Guide</a></li>
+            <li><a href="rent-receipt-hra-guide" class="hover:text-white transition-colors">HRA Rent Receipt Blueprint</a></li>
+            <li><a href="/#faq" class="hover:text-white transition-colors">Billing & UPI FAQs</a></li>
+            <li><a href="/#data-security" class="hover:text-white transition-colors">Data Privacy Guarantee</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Legal & Policies -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Legal & Company</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="about" class="hover:text-white transition-colors">About Us & Mission</a></li>
+            <li><a href="privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="terms" class="hover:text-white transition-colors">Terms of Service</a></li>
+            <li><a href="disclaimer" class="hover:text-white transition-colors">Legal Disclaimer</a></li>
+            <li><a href="contact" class="hover:text-white transition-colors">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: Help & Privacy -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Support & Privacy</h4>
+          <p class="text-xs text-slate-400 mb-2 leading-relaxed">
+            100% private. All invoice computations occur client-side in your browser.
+          </p>
+          <div class="space-y-1 text-xs">
+            <p><span class="text-slate-500">General:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
+            <p><span class="text-slate-500">Privacy:</span> <a href="mailto:privacy@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">privacy@upibillmaker.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 text-center text-slate-500 text-[11px]">
+        <p>© 2026 UPIBillMaker.com. All rights reserved. Free tool built for Indian shopkeepers, freelancers, and businesses.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>

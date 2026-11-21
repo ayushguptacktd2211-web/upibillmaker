@@ -121,6 +121,10 @@
           </div>
         </div>
 
+                <a href="gst-invoicing-guide" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+          <i data-lucide="book-open" class="w-4 h-4 text-emerald-600"></i>
+          <span>GST Guides</span>
+        </a>
         <a href="/#faq" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="help-circle" class="w-4 h-4 text-slate-500"></i>
           <span>FAQs</span>
@@ -208,7 +212,60 @@
         </ul>
       </div>
 
+      
+      <!-- Expanded E-E-A-T & Editorial Governance -->
+      <div class="border-t border-slate-100 pt-6 space-y-4">
+        <h2 class="font-heading font-bold text-xl text-slate-900">Our Editorial Standards & Compliance Research Team</h2>
+        <p>
+          At UPIBillMaker, our mission is to simplify complex statutory tax compliances for the everyday Indian business owner. Our content, legal guides, and software calculation engines are reviewed and maintained by a dedicated panel of professionals:
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+          <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs">
+                CA
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-xs sm:text-sm">Indirect Taxation & GST Research Desk</h4>
+                <p class="text-[10px] text-slate-500">Advisory on CGST, SGST, IGST & Section 31 statutory compliance</p>
+              </div>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Monitors official Central Board of Indirect Taxes and Customs (CBIC) notifications, GST Council press releases, and state tax rules to ensure all tax splitting formulas and invoice formats stay 100% compliant with the latest Finance Acts.
+            </p>
+          </div>
+
+          <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-xs">
+                DEV
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-xs sm:text-sm">Client-Side Systems & Security Engineering</h4>
+                <p class="text-[10px] text-slate-500">Specialists in Web Standards, Canvas 2D API & Local Storage</p>
+              </div>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Maintains our zero-database, client-side web application architecture. Validates that every invoice computation, QR rendering, and PDF compilation occurs strictly inside the user's web browser sandbox with zero cloud data harvesting.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zero-Database Technical Guarantee -->
       <div class="border-t border-slate-100 pt-6 space-y-3">
+        <h2 class="font-heading font-bold text-xl text-slate-900">How Our 100% Client-Side Architecture Works</h2>
+        <p>
+          Unlike conventional SaaS billing apps that require you to create an account, upload your customer database, and store your sales figures on remote corporate servers, UPIBillMaker operates entirely within your browser environment:
+        </p>
+        <ol class="list-decimal pl-6 space-y-2 text-xs sm:text-sm text-slate-600">
+          <li><strong>No Backend Database:</strong> We do not run any user database (no SQL, no MongoDB, no cloud storage). When you visit UPIBillMaker, your browser downloads lightweight HTML, CSS, and JavaScript.</li>
+          <li><strong>Local Browser Storage (HTML5 Web Storage):</strong> Your saved items, company profile, and settings are stored locally in your browser's private sandbox storage. No third party can inspect your turnover or margins.</li>
+          <li><strong>Direct Vector PDF & Canvas Rendering:</strong> High-resolution receipts and invoices are compiled dynamically using client-side vector engines (HTML2Canvas & jsPDF) directly inside your device's memory.</li>
+        </ol>
+      </div>
+
+<div class="border-t border-slate-100 pt-6 space-y-3">
         <h2 class="font-heading font-bold text-xl text-slate-900">How We Fund Our Free Service</h2>
         <p>
           UPIBillMaker is completely self-sustaining through ethical, non-intrusive digital advertisements (such as Google AdSense). We never sell your data, gate features behind paywalls, or contact your customers.
@@ -230,55 +287,82 @@
   </main>
 
   <!-- Footer -->
+    <!-- Universal Standardized Footer -->
   <footer class="bg-slate-900 text-slate-400 text-xs py-12 border-t border-slate-800 no-print mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-        <div class="space-y-3">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-8">
+        <!-- Col 1: Brand & Security -->
+        <div class="space-y-3 md:col-span-1">
           <div class="flex items-center gap-2 text-white font-heading font-extrabold text-lg">
             <div class="w-7 h-7 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
               <i data-lucide="qr-code" class="w-4 h-4"></i>
             </div>
             <span>UPI<span class="text-emerald-500">BillMaker</span></span>
           </div>
-          <p class="text-xs text-slate-400">
-            Free GST & Non-GST digital invoice generator with auto-pay UPI QR code. Designed for Indian businesses.
+          <p class="text-xs text-slate-400 leading-relaxed">
+            India's leading 100% free, client-side digital billing platform with auto-pay UPI QR codes.
           </p>
+          <div class="pt-1">
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10px] font-semibold bg-emerald-950/60 text-emerald-400 border border-emerald-800/50">
+              <i data-lucide="shield-check" class="w-3 h-3 text-emerald-400"></i>
+              <span>Zero Server Storage</span>
+            </span>
+          </div>
         </div>
+
+        <!-- Col 2: Billing Generators -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase mb-3">Billing & Receipt Tools</h4>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Billing Tools</h4>
           <ul class="space-y-2 text-xs">
             <li><a href="/" class="hover:text-white transition-colors">Shop & GST Tax Invoice</a></li>
-            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee & QR Scanner Maker</a></li>
-            <li><a href="medical-bill" class="hover:text-white transition-colors">Medical & Pharmacy Bill</a></li>
+            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee & QR Maker</a></li>
+            <li><a href="medical-bill" class="hover:text-white transition-colors">Pharmacy & Medical Bill</a></li>
             <li><a href="restaurant-bill" class="hover:text-white transition-colors">Restaurant & Cafe Slip</a></li>
-            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel & Stay Bill</a></li>
+            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel & Stay Folio</a></li>
             <li><a href="rent-receipt" class="hover:text-white transition-colors">House Rent Receipt (HRA)</a></li>
-            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition Fee Receipt</a></li>
+            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition & Coaching Slip</a></li>
           </ul>
         </div>
+
+        <!-- Col 3: Compliance & Guides -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase mb-3">Legal</h4>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Invoicing Guides</h4>
           <ul class="space-y-2 text-xs">
+            <li><a href="gst-invoicing-guide" class="hover:text-white transition-colors">GST Invoicing Rules 2026</a></li>
+            <li><a href="kacha-vs-pakka-bill" class="hover:text-white transition-colors">Kacha vs Pakka Bill Legal Guide</a></li>
+            <li><a href="rent-receipt-hra-guide" class="hover:text-white transition-colors">HRA Rent Receipt Blueprint</a></li>
+            <li><a href="/#faq" class="hover:text-white transition-colors">Billing & UPI FAQs</a></li>
+            <li><a href="/#data-security" class="hover:text-white transition-colors">Data Privacy Guarantee</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Legal & Policies -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Legal & Company</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="about" class="hover:text-white transition-colors">About Us & Mission</a></li>
             <li><a href="privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a></li>
             <li><a href="terms" class="hover:text-white transition-colors">Terms of Service</a></li>
-            <li><a href="disclaimer" class="hover:text-white transition-colors">Disclaimer</a></li>
-            <li><a href="about" class="hover:text-white transition-colors">About Us</a></li>
-            <li><a href="contact" class="hover:text-white transition-colors">Contact</a></li>
+            <li><a href="disclaimer" class="hover:text-white transition-colors">Legal Disclaimer</a></li>
+            <li><a href="contact" class="hover:text-white transition-colors">Contact Support</a></li>
           </ul>
         </div>
+
+        <!-- Col 5: Help & Privacy -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase mb-3">Privacy & Contact</h4>
-          <p class="text-xs text-slate-400 mb-2">
-            100% Client-Side. No sales figures, customer details, or GST numbers are stored on any server.
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Support & Privacy</h4>
+          <p class="text-xs text-slate-400 mb-2 leading-relaxed">
+            100% private. All invoice computations occur client-side in your browser.
           </p>
           <div class="space-y-1 text-xs">
-            <p><span class="text-slate-500">Contact:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
+            <p><span class="text-slate-500">General:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
             <p><span class="text-slate-500">Privacy:</span> <a href="mailto:privacy@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">privacy@upibillmaker.com</a></p>
           </div>
         </div>
       </div>
-      <div class="pt-8 border-t border-slate-800 text-center">
-        <p>© 2026 UPIBillMaker.com. All rights reserved.</p>
+
+      <div class="pt-8 border-t border-slate-800 text-center text-slate-500 text-[11px]">
+        <p>© 2026 UPIBillMaker.com. All rights reserved. Free tool built for Indian shopkeepers, freelancers, and businesses.</p>
       </div>
     </div>
   </footer>
