@@ -352,29 +352,29 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
 
-  <!-- Header (Sticky on Mobile & Desktop) -->
-  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 no-print shadow-xs">
+    <!-- Header (Sticky on Mobile & Desktop) -->
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 no-print shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <!-- Brand Logo -->
       <a href="/" class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-md shadow-emerald-600/20 flex-shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 shadow-emerald-600/20 flex items-center justify-center text-white shadow-md flex-shrink-0">
           <i data-lucide="qr-code" class="w-5 h-5"></i>
         </div>
         <div>
           <span class="font-heading font-extrabold text-xl text-slate-900 tracking-tight">
             UPI<span class="text-emerald-600">BillMaker</span>
           </span>
-          <p class="text-[9.5px] sm:text-[11px] text-slate-500 font-medium -mt-0.5 sm:-mt-1 block leading-tight">Free GST & Non-GST Invoice Maker</p>
+          <p class="text-[9.5px] sm:text-[11px] text-slate-500 font-medium -mt-0.5 sm:-mt-1 block leading-tight">Free GST &amp; Non-GST Invoice Maker</p>
         </div>
       </a>
 
       <!-- Clean Minimal Nav Links -->
-      <nav class="hidden md:flex items-center gap-2 text-xs font-semibold text-slate-700">
+      <nav class="hidden md:flex items-center gap-1.5 text-xs font-semibold text-slate-700" aria-label="Main Navigation">
         <a href="/" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="receipt" class="w-4 h-4 text-emerald-600"></i>
           <span>Invoice Maker</span>
         </a>
-        <a href="scanner-maker" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-purple-50 hover:text-purple-700 font-semibold flex items-center gap-1.5 transition-colors">
+        <a href="scanner-maker" class="px-3 py-1.5 rounded-lg text-slate-700 hover:text-purple-700 hover:bg-purple-50 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i>
           <span>UPI Standee Maker</span>
         </a>
@@ -386,7 +386,6 @@
             <span>All Templates</span>
             <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform"></i>
           </button>
-          
           <div class="absolute left-0 top-full pt-1.5 w-60 hidden group-hover:block z-50">
             <div class="bg-white rounded-xl shadow-xl border border-slate-200 py-2 text-xs space-y-0.5">
               <a href="/" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
@@ -401,7 +400,7 @@
               <a href="hotel-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700 font-medium transition-colors">
                 <i data-lucide="hotel" class="w-4 h-4 text-indigo-600"></i> Hotel & Homestay Receipt
               </a>
-              <a href="rent-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-emerald-700 bg-emerald-50 font-bold transition-colors">
+              <a href="rent-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-emerald-800 bg-emerald-50 font-bold transition-colors">
                 <i data-lucide="home" class="w-4 h-4 text-emerald-600"></i> House Rent Receipt (HRA)
               </a>
               <a href="tuition-receipt" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-blue-50 hover:text-blue-700 font-medium transition-colors">
@@ -409,60 +408,106 @@
               </a>
               <div class="border-t border-slate-100 my-1"></div>
               <a href="scanner-maker" class="flex items-center gap-2.5 px-3.5 py-2 text-purple-700 hover:bg-purple-50 font-medium transition-colors">
-                <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i> UPI Standee & Sticker Maker
+                <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i> UPI Standee &amp; Sticker Maker
               </a>
             </div>
           </div>
         </div>
 
-                <a href="gst-invoicing-guide" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
-          <i data-lucide="book-open" class="w-4 h-4 text-emerald-600"></i>
-          <span>GST Guides</span>
-        </a>
-        <a href="/#faq" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+        <!-- GST & Tax Guides Dropdown -->
+        <div class="relative group">
+          <a href="guides" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+            <i data-lucide="book-open" class="w-4 h-4 text-emerald-600"></i>
+            <span>GST Guides</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform"></i>
+          </a>
+          <div class="absolute left-0 top-full pt-1.5 w-64 hidden group-hover:block z-50">
+            <div class="bg-white rounded-xl shadow-xl border border-slate-200 py-2 text-xs space-y-0.5">
+              <a href="guides" class="flex items-center gap-2.5 px-3.5 py-2 border-b border-slate-100 font-bold text-emerald-800 bg-emerald-50/60 transition-colors">
+                <i data-lucide="book-open" class="w-4 h-4 text-emerald-600 shrink-0"></i> All Tax & Billing Guides Hub
+              </a>
+              <a href="gst-invoicing-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="file-check" class="w-4 h-4 text-emerald-600 shrink-0"></i> GST Invoicing Rules (Sec 31)
+              </a>
+              <a href="hsn-sac-codes-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="search" class="w-4 h-4 text-emerald-600 shrink-0"></i> HSN & SAC Code Lookup Table
+              </a>
+              <a href="kacha-vs-pakka-bill" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="scale" class="w-4 h-4 text-emerald-600 shrink-0"></i> Kacha vs Pakka Bill Legal Guide
+              </a>
+              <a href="gst-composition-scheme-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="layers" class="w-4 h-4 text-emerald-600 shrink-0"></i> Composition Scheme Bill of Supply
+              </a>
+              <a href="e-way-bill-e-invoice-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="truck" class="w-4 h-4 text-emerald-600 shrink-0"></i> E-Way Bill & E-Invoicing Limits
+              </a>
+              <a href="rent-receipt-hra-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="home" class="w-4 h-4 text-emerald-600 shrink-0"></i> HRA Rent Receipt & Sec 10(13A)
+              </a>
+              <a href="upi-merchant-payments-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="qr-code" class="w-4 h-4 text-emerald-600 shrink-0"></i> Merchant UPI QR & 0% MDR Guide
+              </a>
+              <a href="small-business-billing-checklist" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="clipboard-check" class="w-4 h-4 text-emerald-600 shrink-0"></i> MSME Billing Audit Checklist
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#faq" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="help-circle" class="w-4 h-4 text-slate-500"></i>
           <span>FAQs</span>
         </a>
       </nav>
 
-      <!-- Header Right: Clean Share & Mobile Menu Toggle (Zero Duplicates) -->
+      <!-- Header Right: Clean Share & Mobile Menu Toggle -->
       <div class="flex items-center gap-2">
-        <!-- Website Share Button -->
-        <button type="button" onclick="shareWebsite()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg transition-colors cursor-pointer shadow-2xs" title="Share UPI Bill Maker with friends &amp; businesses">
+        <button type="button" onclick="shareWebsite()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg transition-colors cursor-pointer shadow-sm" title="Share UPI Bill Maker with friends &amp; businesses">
           <i data-lucide="share-2" class="w-3.5 h-3.5 text-emerald-600"></i>
           <span>Share</span>
         </button>
 
-        <!-- Mobile Hamburger Menu Button (Three lines menu) -->
-        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-slate-100 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 cursor-pointer" aria-label="Open Navigation Menu">
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-slate-100 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 cursor-pointer" aria-label="Open Navigation Menu" aria-expanded="false">
           <i data-lucide="menu" id="mobile-menu-icon" class="w-5 h-5"></i>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer / Slide-Down Menu -->
-    <div id="mobile-nav-drawer" class="hidden md:hidden bg-white border-t border-slate-200 shadow-xl transition-all">
-      <div class="max-w-7xl mx-auto px-4 py-4 space-y-3.5">
+    <!-- Mobile Navigation Drawer (Consistent Across All Pages) -->
+    <div id="mobile-nav-drawer" class="hidden md:hidden bg-white border-t border-slate-200 shadow-xl transition-all no-print max-h-[82vh] overflow-y-auto">
+      <div class="max-w-7xl mx-auto px-4 py-4 space-y-4">
+        <button type="button" onclick="shareWebsite(); toggleMobileMenu();" class="w-full flex items-center justify-between p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 font-bold text-xs cursor-pointer hover:bg-emerald-100/70 transition-colors">
+          <div class="flex items-center gap-2">
+            <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <i data-lucide="share-2" class="w-4 h-4"></i>
+            </div>
+            <div class="text-left">
+              <span class="text-xs font-bold block">Share UPI Bill Maker</span>
+              <span class="text-[10px] text-emerald-700 font-normal">Recommend to friends &amp; businesses</span>
+            </div>
+          </div>
+          <i data-lucide="external-link" class="w-4 h-4 text-emerald-600"></i>
+        </button>
+
         <!-- Standee Maker Featured Banner in Mobile Menu -->
         <a href="scanner-maker" class="flex items-center justify-between p-3 rounded-xl bg-purple-50 border border-purple-200 text-purple-900 font-bold text-xs">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-lg bg-purple-600 text-white flex items-center justify-center flex-shrink-0 shadow-xs">
+            <div class="w-9 h-9 rounded-lg bg-purple-600 text-white flex items-center justify-center flex-shrink-0 shadow-sm">
               <i data-lucide="scan-line" class="w-5 h-5"></i>
             </div>
             <div>
               <div class="flex items-center gap-1.5">
-                <span class="text-xs font-bold">UPI Scanner & Standee Maker</span>
+                <span class="text-xs font-bold">UPI Scanner &amp; Standee Maker</span>
                 <span class="text-[9px] font-extrabold uppercase bg-purple-200 text-purple-800 px-1.5 py-0.5 rounded">Free</span>
               </div>
-              <p class="text-[10px] text-purple-600 font-normal">Create printable shop counter QR standees & stickers</p>
+              <p class="text-[10px] text-purple-600 font-normal">Create printable shop counter QR standees &amp; stickers</p>
             </div>
           </div>
           <i data-lucide="chevron-right" class="w-4 h-4 text-purple-400"></i>
         </a>
 
-        <!-- All 6 Industry Bill Templates (Mobile) -->
         <div>
-          <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2 px-1">Choose Bill Template (6 Formats)</span>
+          <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2 px-1">Billing &amp; Receipt Generators</span>
           <div class="grid grid-cols-2 gap-2 text-xs">
             <a href="/" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-300 text-left transition-colors">
               <i data-lucide="shopping-bag" class="w-4 h-4 text-emerald-600 flex-shrink-0"></i>
@@ -496,7 +541,7 @@
               <i data-lucide="home" class="w-4 h-4 text-emerald-600 flex-shrink-0"></i>
               <div>
                 <span class="font-bold text-emerald-900 text-xs block">Rent (HRA Proof)</span>
-                <span class="text-[9px] text-emerald-700 font-bold">Active Template</span>
+                <span class="text-[9px] text-emerald-700 font-bold">Active Page</span>
               </div>
             </a>
             <a href="tuition-receipt" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-left transition-colors">
@@ -508,11 +553,69 @@
             </a>
           </div>
         </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-2 px-1">
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">GST, Tax &amp; UPI Handbooks</span>
+            <a href="guides" class="text-[10px] font-bold text-emerald-700 hover:underline">View All 8 Guides →</a>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="guides" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">Guides Hub</span>
+            </a>
+            <a href="gst-invoicing-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="file-check" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">GST Rules 2026</span>
+            </a>
+            <a href="hsn-sac-codes-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">HSN & SAC Codes</span>
+            </a>
+            <a href="kacha-vs-pakka-bill" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="scale" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">Kacha vs Pakka</span>
+            </a>
+            <a href="gst-composition-scheme-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">Composition Scheme</span>
+            </a>
+            <a href="e-way-bill-e-invoice-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="truck" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">E-Way & E-Invoice</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600 px-1">
+          <a href="about" class="hover:text-emerald-700">About Us</a>
+          <a href="contact" class="hover:text-emerald-700">Contact</a>
+          <a href="privacy-policy" class="hover:text-emerald-700">Privacy</a>
+          <a href="#faq" onclick="toggleMobileMenu()" class="hover:text-emerald-700">FAQs</a>
+        </div>
       </div>
     </div>
   </header>
 
   
+  <!-- Compact Contextual Regulatory Intro Strip -->
+  <div class="w-full max-w-5xl mx-auto px-2.5 sm:px-6 lg:px-8 pt-4 no-print">
+    <div class="bg-gradient-to-r from-emerald-50/90 via-white to-teal-50/70 border border-emerald-200/80 rounded-xl p-3.5 sm:p-4 text-xs sm:text-sm text-slate-700 leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="space-y-1">
+        <div class="flex items-center gap-2">
+          <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[10px] font-bold uppercase tracking-wider">HRA Tax Exemption Proof</span>
+          <span class="text-[11px] text-slate-500">Section 10(13A) • Landlord PAN • ₹1 Revenue Stamp</span>
+        </div>
+        <p class="text-xs text-slate-600">
+          Generate employer-ready House Rent Receipts compliant with <strong>Section 10(13A) &amp; Rule 2A</strong> of the Income Tax Act for Form 12BB payroll submission—automatically handling <strong>Landlord PAN notices (&gt;₹1 Lakh/yr)</strong> and <strong>₹1 Revenue Stamp vs E-Payment badges</strong>.
+        </p>
+      </div>
+      <a href="#hra-calculator-box" class="shrink-0 text-xs font-bold text-emerald-800 hover:text-emerald-950 bg-white px-3 py-1.5 rounded-lg border border-emerald-200 shadow-sm whitespace-nowrap self-start sm:self-center">
+        Open HRA Calculator ↓
+      </a>
+    </div>
+  </div>
+
   <!-- Main Tool Workspace -->
   <main class="w-full max-w-5xl mx-auto px-2.5 sm:px-6 lg:px-8 py-4 sm:py-8 space-y-5 sm:space-y-6">
       <div id="col-preview" class="w-full space-y-4">
@@ -526,14 +629,14 @@
             </h1>
             <p class="text-[11px] sm:text-xs text-slate-500 font-medium truncate">Live WYSIWYG • Sec 10(13A) IT Exemption Compliant</p>
           </div>
-          <a href="#col-form" class="shrink-0 inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-xs font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-lg transition-all shadow-2xs">
+          <a href="#col-form" class="shrink-0 inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-xs font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-lg transition-all shadow-sm">
             <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
             <span>Edit Details ↓</span>
           </a>
         </div>
 
         <!-- Status & Customize Bar -->
-        <div class="bg-white rounded-xl sm:rounded-2xl border border-slate-200 p-2.5 sm:p-3 shadow-xs flex items-center justify-between gap-2 no-print">
+        <div class="bg-white rounded-xl sm:rounded-2xl border border-slate-200 p-2.5 sm:p-3 shadow-sm flex items-center justify-between gap-2 no-print">
           <div class="text-xs text-slate-700 font-bold flex items-center gap-1.5">
             <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
             <span>Official HRA Receipt</span>
@@ -596,7 +699,7 @@
             <div class="flex items-center gap-2">
               <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider whitespace-nowrap">Receipt Format:</span>
               <div class="inline-flex rounded-lg border border-slate-200 p-0.5 bg-slate-50 text-xs font-semibold">
-                <button type="button" onclick="setRentFormat('hra')" id="btn-fmt-hra" class="px-2.5 py-1 rounded-md transition-all bg-white text-slate-900 shadow-xs font-bold">
+                <button type="button" onclick="setRentFormat('hra')" id="btn-fmt-hra" class="px-2.5 py-1 rounded-md transition-all bg-white text-slate-900 shadow-sm font-bold">
                   Official HRA Exemption (Sec 10)
                 </button>
                 <button type="button" onclick="setRentFormat('residential')" id="btn-fmt-residential" class="px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-slate-900 font-semibold">
@@ -612,7 +715,7 @@
         </div>
 
         <!-- Direct WYSIWYG Click-to-Edit Tip Banner -->
-        <div class="w-full bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200/80 rounded-xl p-2.5 sm:p-3 text-xs text-emerald-950 flex items-center justify-between gap-2 shadow-xs no-print">
+        <div class="w-full bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200/80 rounded-xl p-2.5 sm:p-3 text-xs text-emerald-950 flex items-center justify-between gap-2 shadow-sm no-print">
           <div class="flex items-center gap-2">
             <i data-lucide="sparkles" class="w-4 h-4 text-emerald-700 shrink-0"></i>
             <div>
@@ -620,7 +723,7 @@
               <span class="text-emerald-900"> Click any text directly on the receipt to edit tenant, landlord, rent amount, or address. Tap 'Customize' or [✕] to hide sections.</span>
             </div>
           </div>
-          <button type="button" onclick="toggleSectionCustomizer()" class="shrink-0 text-[11px] font-bold text-emerald-800 bg-white hover:bg-emerald-100 border border-emerald-300 px-2.5 py-1 rounded-lg transition-colors cursor-pointer flex items-center gap-1 shadow-xs">
+          <button type="button" onclick="toggleSectionCustomizer()" class="shrink-0 text-[11px] font-bold text-emerald-800 bg-white hover:bg-emerald-100 border border-emerald-300 px-2.5 py-1 rounded-lg transition-colors cursor-pointer flex items-center gap-1 shadow-sm">
             <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i> Customize
           </button>
         </div>
@@ -774,9 +877,7 @@
           </div>
         </div>
       </div>
-
-
-
+    </div>
 
     <div id="col-form" class="w-full bg-white p-3.5 sm:p-8 rounded-xl sm:rounded-2xl border border-slate-200 shadow-sm space-y-5 sm:space-y-6 no-print">
       <div class="flex flex-wrap items-center justify-between gap-2.5 pb-3 border-b border-slate-100">
@@ -991,7 +1092,7 @@
 
       <!-- 3 Pillars of Rent Receipts -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2">
-        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-emerald-300 transition-all space-y-3">
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm hover:border-emerald-300 transition-all space-y-3">
           <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold">
             <i data-lucide="file-check-2" class="w-5 h-5 text-emerald-600"></i>
           </div>
@@ -1001,7 +1102,7 @@
           </p>
         </div>
 
-        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-emerald-300 transition-all space-y-3">
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm hover:border-emerald-300 transition-all space-y-3">
           <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold">
             <i data-lucide="stamp" class="w-5 h-5 text-emerald-600"></i>
           </div>
@@ -1011,7 +1112,7 @@
           </p>
         </div>
 
-        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-emerald-300 transition-all space-y-3">
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm hover:border-emerald-300 transition-all space-y-3">
           <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold">
             <i data-lucide="credit-card" class="w-5 h-5 text-emerald-600"></i>
           </div>
@@ -1036,7 +1137,7 @@
         </p>
       </div>
 
-      <div class="divide-y divide-slate-200 bg-white rounded-2xl border border-slate-200 shadow-xs p-6 text-xs sm:text-sm space-y-4">
+      <div class="divide-y divide-slate-200 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 text-xs sm:text-sm space-y-4">
         <div class="pt-4 first:pt-0">
           <h4 class="font-bold text-slate-900 text-sm mb-1.5 flex items-start gap-2">
             <span class="text-emerald-600 font-extrabold">Q1.</span>
@@ -1069,14 +1170,121 @@
       </div>
     </div>
 
+  
+    <!-- Section 3: Interactive Live HRA Tax Exemption Calculator + Worked Table -->
+    <div id="hra-calculator-box" class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-emerald-50 via-white to-teal-50 border border-emerald-200 shadow-sm space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-100 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Built-In Income Tax Tool</span>
+          <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900">Calculate Your Annual HRA Tax Exemption (Rule 2A)</h3>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Old Tax Regime</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs">
+        <div>
+          <label for="rr-basic" class="block font-semibold text-slate-700 mb-1">Monthly Basic + DA (₹)</label>
+          <input id="rr-basic" type="number" value="50000" min="0" oninput="calcRentPageHra()" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg font-mono font-bold text-slate-900">
+        </div>
+        <div>
+          <label for="rr-hra" class="block font-semibold text-slate-700 mb-1">Monthly HRA Received (₹)</label>
+          <input id="rr-hra" type="number" value="20000" min="0" oninput="calcRentPageHra()" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg font-mono font-bold text-slate-900">
+        </div>
+        <div>
+          <label for="rr-paid" class="block font-semibold text-slate-700 mb-1">Monthly Rent Paid (₹)</label>
+          <input id="rr-paid" type="number" value="18000" min="0" oninput="calcRentPageHra()" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg font-mono font-bold text-slate-900">
+        </div>
+        <div>
+          <label for="rr-city" class="block font-semibold text-slate-700 mb-1">City Tier</label>
+          <select id="rr-city" onchange="calcRentPageHra()" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg font-semibold text-slate-800">
+            <option value="0.5" selected>Metro (Del/Mum/Kol/Chn - 50%)</option>
+            <option value="0.4">Non-Metro (Other Cities - 40%)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="p-3.5 bg-emerald-600 text-white rounded-xl">
+          <span class="text-[11px] text-emerald-100 block">Tax-Exempt HRA (Annual)</span>
+          <span id="rr-exempt-out" class="font-mono font-extrabold text-lg">₹1,56,000 / year</span>
+        </div>
+        <div class="p-3.5 bg-white border border-slate-200 rounded-xl">
+          <span class="text-[11px] text-slate-500 block">Taxable HRA Portion</span>
+          <span id="rr-taxable-out" class="font-mono font-extrabold text-lg text-slate-900">₹84,000 / year</span>
+        </div>
+        <div class="p-3.5 bg-white border border-slate-200 rounded-xl">
+          <span class="text-[11px] text-slate-500 block">PAN &amp; TDS Compliance Check</span>
+          <span id="rr-pan-out" class="font-bold text-xs sm:text-sm text-amber-700 block mt-0.5">Landlord PAN Mandatory (&gt;₹1L/yr)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 4: Step-by-Step Guide, Section 194-IB TDS & Complete FAQs -->
+    <div class="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-6">
+      <div class="space-y-1 border-b border-slate-100 pb-4">
+        <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900">Section 194-IB High-Value Rent TDS &amp; Common HRA Rejection Mistakes</h3>
+        <p class="text-xs text-slate-500">Essential rules for salaried employees, remote tech workers paying rent to parents, and tenants paying above ₹50,000/month</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm text-slate-600 leading-relaxed">
+        <div class="space-y-3">
+          <h4 class="font-bold text-slate-900 text-sm">1. Tenant TDS Deduction Above ₹50,000/Month (Sec 194-IB)</h4>
+          <p>
+            If your monthly house rent exceeds <strong>₹50,000 per month</strong> paid to a resident landlord, Section 194-IB mandates that even salaried individuals must deduct <strong>2% TDS</strong> (revised from 5% effective Oct 2024) in the final month of the financial year (March) or tenancy, deposit it using <strong>Form 26QC</strong>, and hand Form 16C to the landlord.
+          </p>
+          <h4 class="font-bold text-slate-900 text-sm pt-1">2. Paying Rent to NRI Landlord (Section 195)</h4>
+          <p>
+            If your landlord is a Non-Resident Indian (NRI), Section 195 applies irrespective of monthly rent amount—requiring mandatory TAN registration and 31.2% TDS deduction unless a lower TDS certificate is produced.
+          </p>
+        </div>
+        <div class="space-y-3">
+          <h4 class="font-bold text-slate-900 text-sm">3. Old vs New Income Tax Regime Trade-Off</h4>
+          <p>
+            HRA exemption under Section 10(13A) works <strong>exclusively under the Old Tax Regime</strong>. Under the default New Tax Regime (Section 115BAC), no HRA deduction is granted. Compare total deductions (HRA + 80C ₹1.5L + 80D health insurance + NPS) before locking your payroll regime choice in April.
+          </p>
+          <h4 class="font-bold text-slate-900 text-sm pt-1">4. Digital UPI Proof Replaces ₹1 Stamp</h4>
+          <p>
+            Paying rent monthly via UPI/NEFT directly into your landlord's bank account removes the Indian Stamp Act ₹1 revenue stamp requirement while creating crystal-clear bank statement verification in case of Section 143(2) scrutiny.
+          </p>
+        </div>
+      </div>
+      <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <span class="text-emerald-950 font-medium">Read our complete 1,100-word Income Tax HRA Blueprint covering Form 12BB and Rent Paid to Parents:</span>
+        <a href="rent-receipt-hra-guide" class="px-3.5 py-2 rounded-lg bg-emerald-600 text-white font-bold hover:bg-emerald-700">Open Full HRA Blueprint →</a>
+      </div>
+    </div>
+    <script>
+      function calcRentPageHra() {
+        var b = parseFloat(document.getElementById('rr-basic').value) || 0;
+        var h = parseFloat(document.getElementById('rr-hra').value) || 0;
+        var p = parseFloat(document.getElementById('rr-paid').value) || 0;
+        var c = parseFloat(document.getElementById('rr-city').value) || 0.5;
+        var exMo = Math.min(h, b * c, Math.max(0, p - 0.10 * b));
+        var txMo = Math.max(0, h - exMo);
+        document.getElementById('rr-exempt-out').textContent = '₹' + Math.round(exMo * 12).toLocaleString('en-IN') + ' / year';
+        document.getElementById('rr-taxable-out').textContent = '₹' + Math.round(txMo * 12).toLocaleString('en-IN') + ' / year';
+        var panEl = document.getElementById('rr-pan-out');
+        if (p > 50000) {
+          panEl.textContent = 'PAN + 2% TDS (Sec 194-IB) Mandatory';
+          panEl.className = 'font-bold text-xs sm:text-sm text-rose-700 block mt-0.5';
+        } else if (p * 12 > 100000) {
+          panEl.textContent = 'Landlord PAN Mandatory (>₹1L/yr)';
+          panEl.className = 'font-bold text-xs sm:text-sm text-amber-700 block mt-0.5';
+        } else {
+          panEl.textContent = 'Landlord PAN Optional (≤₹1L/yr)';
+          panEl.className = 'font-bold text-xs sm:text-sm text-emerald-700 block mt-0.5';
+        }
+      }
+      calcRentPageHra();
+    </script>
+
   </section>
 
-  <!-- Universal Standardized Footer -->
+    <!-- Universal Standardized Footer -->
   <footer class="bg-slate-900 text-slate-400 text-xs py-12 border-t border-slate-800 no-print mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 mb-8">
         <!-- Col 1: Brand & Security -->
-        <div class="space-y-3 md:col-span-1">
+        <div class="space-y-3 sm:col-span-2 md:col-span-1">
           <div class="flex items-center gap-2 text-white font-heading font-extrabold text-lg">
             <div class="w-7 h-7 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
               <i data-lucide="qr-code" class="w-4 h-4"></i>
@@ -1084,7 +1292,7 @@
             <span>UPI<span class="text-emerald-500">BillMaker</span></span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
-            India's leading 100% free, client-side digital billing platform with auto-pay UPI QR codes.
+            India's 100% free, client-side digital billing utility &amp; GST resource platform with auto-pay UPI QR codes.
           </p>
           <div class="pt-1">
             <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10px] font-semibold bg-emerald-950/60 text-emerald-400 border border-emerald-800/50">
@@ -1098,55 +1306,59 @@
         <div>
           <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Billing Tools</h4>
           <ul class="space-y-2 text-xs">
-            <li><a href="/" class="hover:text-white transition-colors">Shop & GST Tax Invoice</a></li>
-            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee & QR Maker</a></li>
-            <li><a href="medical-bill" class="hover:text-white transition-colors">Pharmacy & Medical Bill</a></li>
-            <li><a href="restaurant-bill" class="hover:text-white transition-colors">Restaurant & Cafe Slip</a></li>
-            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel & Stay Folio</a></li>
+            <li><a href="/" class="hover:text-white transition-colors">Shop &amp; GST Tax Invoice</a></li>
+            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee &amp; QR Maker</a></li>
+            <li><a href="medical-bill" class="hover:text-white transition-colors">Pharmacy &amp; Medical Bill</a></li>
+            <li><a href="restaurant-bill" class="hover:text-white transition-colors">Restaurant &amp; Cafe Slip</a></li>
+            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel &amp; Stay Folio</a></li>
             <li><a href="rent-receipt" class="hover:text-white transition-colors">House Rent Receipt (HRA)</a></li>
-            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition & Coaching Slip</a></li>
+            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition &amp; Coaching Slip</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Compliance & Guides -->
+        <!-- Col 3: GST & Tax Guides -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Invoicing Guides</h4>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Tax &amp; GST Guides</h4>
           <ul class="space-y-2 text-xs">
-            <li><a href="gst-invoicing-guide" class="hover:text-white transition-colors">GST Invoicing Rules 2026</a></li>
-            <li><a href="kacha-vs-pakka-bill" class="hover:text-white transition-colors">Kacha vs Pakka Bill Legal Guide</a></li>
-            <li><a href="rent-receipt-hra-guide" class="hover:text-white transition-colors">HRA Rent Receipt Blueprint</a></li>
-            <li><a href="/#faq" class="hover:text-white transition-colors">Billing & UPI FAQs</a></li>
-            <li><a href="/#data-security" class="hover:text-white transition-colors">Data Privacy Guarantee</a></li>
+            <li><a href="guides" class="hover:text-white text-emerald-400 font-semibold transition-colors">All Knowledge Guides Hub</a></li>
+            <li><a href="gst-invoicing-guide" class="hover:text-white transition-colors">GST Invoicing Rules (Sec 31)</a></li>
+            <li><a href="hsn-sac-codes-guide" class="hover:text-white transition-colors">HSN &amp; SAC Code Lookup</a></li>
+            <li><a href="kacha-vs-pakka-bill" class="hover:text-white transition-colors">Kacha vs Pakka Bill Guide</a></li>
+            <li><a href="gst-composition-scheme-guide" class="hover:text-white transition-colors">Composition Bill of Supply</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Legal & Policies -->
+        <!-- Col 4: Business Resources -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Legal & Company</h4>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">MSME Handbooks</h4>
           <ul class="space-y-2 text-xs">
-            <li><a href="about" class="hover:text-white transition-colors">About Us & Mission</a></li>
+            <li><a href="e-way-bill-e-invoice-guide" class="hover:text-white transition-colors">E-Way Bill &amp; E-Invoice Rules</a></li>
+            <li><a href="rent-receipt-hra-guide" class="hover:text-white transition-colors">HRA Rent Receipt &amp; Sec 10(13A)</a></li>
+            <li><a href="upi-merchant-payments-guide" class="hover:text-white transition-colors">Merchant UPI &amp; 0% MDR Guide</a></li>
+            <li><a href="small-business-billing-checklist" class="hover:text-white transition-colors">Billing &amp; Audit Checklist</a></li>
+            <li><a href="/#faq" class="hover:text-white transition-colors">Billing &amp; UPI FAQs</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: Legal & Contact -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Company &amp; Legal</h4>
+          <ul class="space-y-2 text-xs mb-3">
+            <li><a href="about" class="hover:text-white transition-colors">About Us &amp; Architecture</a></li>
+            <li><a href="contact" class="hover:text-white transition-colors">Contact &amp; Support</a></li>
             <li><a href="privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a></li>
             <li><a href="terms" class="hover:text-white transition-colors">Terms of Service</a></li>
             <li><a href="disclaimer" class="hover:text-white transition-colors">Legal Disclaimer</a></li>
-            <li><a href="contact" class="hover:text-white transition-colors">Contact Support</a></li>
           </ul>
-        </div>
-
-        <!-- Col 5: Help & Privacy -->
-        <div>
-          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Support & Privacy</h4>
-          <p class="text-xs text-slate-400 mb-2 leading-relaxed">
-            100% private. All invoice computations occur client-side in your browser.
-          </p>
-          <div class="space-y-1 text-xs">
-            <p><span class="text-slate-500">General:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
+          <div class="space-y-1 text-[11px] pt-2 border-t border-slate-800">
+            <p><span class="text-slate-500">Email:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
             <p><span class="text-slate-500">Privacy:</span> <a href="mailto:privacy@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">privacy@upibillmaker.com</a></p>
           </div>
         </div>
       </div>
 
       <div class="pt-8 border-t border-slate-800 text-center text-slate-500 text-[11px]">
-        <p>© 2026 UPIBillMaker.com. All rights reserved. Free tool built for Indian shopkeepers, freelancers, and businesses.</p>
+        <p>© 2026 UPIBillMaker.com. All rights reserved. Built as an independent client-side digital invoicing utility for Indian small businesses.</p>
       </div>
     </div>
   </footer>
@@ -1161,16 +1373,22 @@
 
     // Mobile Hamburger Menu Drawer Toggle
     function toggleMobileMenu() {
-      const drawer = document.getElementById('mobile-nav-drawer');
-      const icon = document.getElementById('mobile-menu-icon');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var btn = document.getElementById('mobile-menu-btn');
       if (drawer) {
-        const isHidden = drawer.classList.contains('hidden');
+        var isHidden = drawer.classList.contains('hidden');
         if (isHidden) {
           drawer.classList.remove('hidden');
-          if (icon) icon.setAttribute('data-lucide', 'x');
+          if (btn) {
+            btn.setAttribute('aria-expanded', 'true');
+            btn.innerHTML = '<i data-lucide="x" id="mobile-menu-icon" class="w-5 h-5"></i>';
+          }
         } else {
           drawer.classList.add('hidden');
-          if (icon) icon.setAttribute('data-lucide', 'menu');
+          if (btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.innerHTML = '<i data-lucide="menu" id="mobile-menu-icon" class="w-5 h-5"></i>';
+          }
         }
         if (window.lucide && typeof lucide.createIcons === 'function') {
           lucide.createIcons();
@@ -1204,7 +1422,7 @@
         const btn = document.getElementById('btn-fmt-' + f);
         if (btn) {
           if (f === fmt) {
-            btn.className = 'px-2.5 py-1 rounded-md transition-all bg-white text-slate-900 shadow-xs font-bold';
+            btn.className = 'px-2.5 py-1 rounded-md transition-all bg-white text-slate-900 shadow-sm font-bold';
           } else {
             btn.className = 'px-2.5 py-1 rounded-md transition-all text-slate-600 hover:text-slate-900 font-semibold';
           }
@@ -1243,10 +1461,10 @@
         const btn = document.getElementById('btn-thm-' + t);
         if (btn) {
           if (t === thm) {
-            btn.classList.add('bg-white', 'text-slate-900', 'shadow-xs', 'font-bold');
+            btn.classList.add('bg-white', 'text-slate-900', 'shadow-sm', 'font-bold');
             btn.classList.remove('text-slate-600');
           } else {
-            btn.classList.remove('bg-white', 'text-slate-900', 'shadow-xs', 'font-bold');
+            btn.classList.remove('bg-white', 'text-slate-900', 'shadow-sm', 'font-bold');
             btn.classList.add('text-slate-600');
           }
         }
@@ -2244,7 +2462,7 @@
       presets.forEach(p => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'text-[11px] bg-white hover:bg-emerald-100 text-emerald-900 border border-emerald-300 px-2.5 py-1 rounded-full font-medium transition cursor-pointer shadow-2xs hover:scale-[1.02] flex items-center gap-1 active:scale-95';
+        btn.className = 'text-[11px] bg-white hover:bg-emerald-100 text-emerald-900 border border-emerald-300 px-2.5 py-1 rounded-full font-medium transition cursor-pointer shadow-sm hover:scale-[1.02] flex items-center gap-1 active:scale-95';
         btn.innerHTML = `<span class="text-emerald-700 font-bold">+</span> <span>₹${Number(p.amount).toLocaleString('en-IN')}</span> <span class="text-slate-500 font-normal">(${escapeHTML(p.label)})</span>`;
         btn.onclick = () => quickSetRent(p.amount);
         container.appendChild(btn);
@@ -2463,7 +2681,7 @@
   </script>
 
   <!-- Custom 1-Tap Quick Rent Presets Manager Modal -->
-  <div id="quick-rent-modal" onclick="if(event.target === this) closeQuickRentModal()" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
+  <div id="quick-rent-modal" onclick="if(event.target === this) closeQuickRentModal()" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
     <div class="bg-white rounded-2xl max-w-lg w-full p-4 sm:p-6 shadow-2xl border border-slate-200 space-y-3 sm:space-y-4 relative max-h-[90vh] flex flex-col" onclick="event.stopPropagation()">
       <div class="flex items-center justify-between pb-3 border-b border-slate-100">
         <div>

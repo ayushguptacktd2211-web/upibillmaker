@@ -143,7 +143,7 @@
     var liHref = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url);
 
     var modalHtml = `
-      <div id="website-share-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs transition-opacity" onclick="if(event.target===this)closeShareModal()">
+      <div id="website-share-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="if(event.target===this)closeShareModal()">
         <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-md w-full overflow-hidden transform transition-all animate-in fade-in zoom-in-95 duration-150">
           <!-- Modal Header -->
           <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/80">
@@ -167,7 +167,7 @@
             <div class="grid grid-cols-2 gap-2.5">
               <!-- WhatsApp -->
               <a id="share-btn-wa" href="${waHref}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 p-3 rounded-xl border border-emerald-200 bg-emerald-50/60 hover:bg-emerald-100/80 text-emerald-800 transition-all font-semibold text-xs group">
-                <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm">
                   <i data-lucide="message-circle" class="w-4 h-4"></i>
                 </div>
                 <span>WhatsApp</span>
@@ -175,7 +175,7 @@
 
               <!-- Telegram -->
               <a id="share-btn-tg" href="${tgHref}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 p-3 rounded-xl border border-sky-200 bg-sky-50/60 hover:bg-sky-100/80 text-sky-800 transition-all font-semibold text-xs group">
-                <div class="w-7 h-7 rounded-lg bg-sky-500 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                <div class="w-7 h-7 rounded-lg bg-sky-500 text-white flex items-center justify-center shrink-0 shadow-sm">
                   <i data-lucide="send" class="w-4 h-4"></i>
                 </div>
                 <span>Telegram</span>
@@ -183,7 +183,7 @@
 
               <!-- X (Twitter) -->
               <a id="share-btn-x" href="${xHref}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-800 transition-all font-semibold text-xs group">
-                <div class="w-7 h-7 rounded-lg bg-black text-white flex items-center justify-center shrink-0 shadow-2xs">
+                <div class="w-7 h-7 rounded-lg bg-black text-white flex items-center justify-center shrink-0 shadow-sm">
                   <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
                   </svg>
@@ -193,8 +193,10 @@
 
               <!-- LinkedIn -->
               <a id="share-btn-li" href="${liHref}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 p-3 rounded-xl border border-blue-200 bg-blue-50/60 hover:bg-blue-100/80 text-blue-800 transition-all font-semibold text-xs group">
-                <div class="w-7 h-7 rounded-lg bg-blue-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                  <i data-lucide="linkedin" class="w-4 h-4"></i>
+                <div class="w-7 h-7 rounded-lg bg-blue-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
                 </div>
                 <span>LinkedIn</span>
               </a>
@@ -205,7 +207,7 @@
               <label class="block text-xs font-semibold text-slate-600 mb-1.5">Or copy website link:</label>
               <div class="flex items-center gap-1.5 p-1.5 bg-slate-100 border border-slate-200 rounded-xl">
                 <input id="share-modal-url-input" type="text" readonly value="${url}" class="bg-transparent text-xs text-slate-700 font-mono px-2 py-1 grow outline-none select-all" />
-                <button type="button" id="share-modal-copy-btn" onclick="copyShareUrl()" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg flex items-center gap-1 transition-all shrink-0 cursor-pointer shadow-xs">
+                <button type="button" id="share-modal-copy-btn" onclick="copyShareUrl()" class="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg flex items-center gap-1 transition-all shrink-0 cursor-pointer shadow-sm">
                   <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                   <span>Copy</span>
                 </button>
@@ -470,7 +472,7 @@
 
   function createBillShareModalDOM() {
     var modalHtml = `
-      <div id="bill-share-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-slate-900/60 backdrop-blur-xs transition-opacity no-print" onclick="if(event.target===this)closeBillShareModal()">
+      <div id="bill-share-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-slate-900/60 backdrop-blur-sm transition-opacity no-print" onclick="if(event.target===this)closeBillShareModal()">
         <div class="bg-white rounded-2xl shadow-2xl border border-slate-200/90 max-w-md w-full overflow-hidden transform transition-all animate-in fade-in zoom-in-95 duration-150 flex flex-col">
           <!-- Modal Header (Compact & Crisp) -->
           <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between bg-slate-50/90 shrink-0">
@@ -495,7 +497,7 @@
             <div class="p-2.5 sm:p-3 rounded-xl border border-slate-200/90 bg-slate-50/50 hover:bg-emerald-50/40 hover:border-emerald-300 transition-all">
               <div class="flex items-center justify-between gap-2 mb-2">
                 <div class="flex items-center gap-2">
-                  <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                  <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm">
                     <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
                   </div>
                   <div>
@@ -506,7 +508,7 @@
                 <span class="text-[9px] font-semibold text-emerald-700 bg-emerald-100/80 px-1.5 py-0.5 rounded shrink-0">Text + UPI</span>
               </div>
               <div class="flex items-center gap-1.5">
-                <button type="button" id="btn-share-text-any" onclick="shareBillTextToAny()" class="flex-1 py-1.5 px-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-[11px] font-bold rounded-lg flex items-center justify-center gap-1 transition-all shadow-2xs cursor-pointer">
+                <button type="button" id="btn-share-text-any" onclick="shareBillTextToAny()" class="flex-1 py-1.5 px-2.5 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-[11px] font-bold rounded-lg flex items-center justify-center gap-1 transition-all shadow-sm cursor-pointer">
                   <i data-lucide="message-circle" class="w-3 h-3"></i>
                   <span>Share on WhatsApp</span>
                 </button>
@@ -525,7 +527,7 @@
             <div class="p-2.5 sm:p-3 rounded-xl border border-slate-200/90 bg-slate-50/50 hover:bg-blue-50/40 hover:border-blue-300 transition-all">
               <div class="flex items-center justify-between gap-2 mb-2">
                 <div class="flex items-center gap-2">
-                  <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                  <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-sm">
                     <i data-lucide="image" class="w-3.5 h-3.5"></i>
                   </div>
                   <div>
@@ -536,7 +538,7 @@
                 <span class="text-[9px] font-semibold text-blue-700 bg-blue-100/80 px-1.5 py-0.5 rounded shrink-0">Ultra HD</span>
               </div>
               <div class="flex items-center gap-1.5">
-                <button type="button" id="btn-share-bill-png" onclick="shareBillPNG()" class="flex-1 py-1.5 px-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-[11px] font-bold rounded-lg flex items-center justify-center gap-1 transition-all shadow-2xs cursor-pointer">
+                <button type="button" id="btn-share-bill-png" onclick="shareBillPNG()" class="flex-1 py-1.5 px-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-[11px] font-bold rounded-lg flex items-center justify-center gap-1 transition-all shadow-sm cursor-pointer">
                   <i data-lucide="share-2" class="w-3 h-3"></i>
                   <span>Share Image</span>
                 </button>
@@ -551,7 +553,7 @@
             <div class="p-2.5 sm:p-3 rounded-xl border border-slate-200/90 bg-slate-50/50 hover:bg-rose-50/40 hover:border-rose-300 transition-all">
               <div class="flex items-center justify-between gap-2 mb-2">
                 <div class="flex items-center gap-2">
-                  <div class="w-7 h-7 rounded-lg bg-rose-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                  <div class="w-7 h-7 rounded-lg bg-rose-600 text-white flex items-center justify-center shrink-0 shadow-sm">
                     <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
                   </div>
                   <div>
@@ -562,7 +564,7 @@
                 <span class="text-[9px] font-semibold text-rose-700 bg-rose-100/80 px-1.5 py-0.5 rounded shrink-0">PDF File</span>
               </div>
               <div class="flex items-center gap-1.5">
-                <button type="button" id="btn-share-bill-pdf" onclick="shareBillPDF()" class="flex-1 py-1.5 px-2.5 bg-rose-600 hover:bg-rose-700 active:bg-rose-800 text-white text-[11px] font-bold rounded-lg flex items-center justify-center gap-1 transition-all shadow-2xs cursor-pointer">
+                <button type="button" id="btn-share-bill-pdf" onclick="shareBillPDF()" class="flex-1 py-1.5 px-2.5 bg-rose-600 hover:bg-rose-700 active:bg-rose-800 text-white text-[11px] font-bold rounded-lg flex items-center justify-center gap-1 transition-all shadow-sm cursor-pointer">
                   <i data-lucide="share-2" class="w-3 h-3"></i>
                   <span>Share PDF</span>
                 </button>

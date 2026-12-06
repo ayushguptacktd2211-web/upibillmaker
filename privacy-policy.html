@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>
-    // Clean SEO URL Routing: Normalize /index.html to / and strip .html extensions
+  <script>
     if (window.location.pathname.endsWith('.html')) {
       var cleanPath = window.location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '') || '/';
       window.history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
@@ -16,41 +15,36 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-L1T8R48M8S');
   </script>
   <!-- Google AdSense Verification & Auto Ads -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7466295087407962"
-     crossorigin="anonymous"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7466295087407962" crossorigin="anonymous"></script>
 
-  <title>Privacy Policy – Client-Side Data Security | UPIBillMaker.com</title>
-  <meta name="description" content="Read the Privacy Policy of UPIBillMaker.com. Learn about our strict 100% client-side privacy architecture, zero-database storage, and Google AdSense cookie disclosures.">
+  <title>Privacy Policy – Client-Side Data Security & AdSense Cookies | UPIBillMaker.com</title>
+  <meta name="description" content="Read the Privacy Policy of UPIBillMaker.com: 100% client-side zero-server billing architecture, localStorage usage, GA4 analytics, and Google AdSense cookie opt-out disclosures.">
   <link rel="canonical" href="https://upibillmaker.com/privacy-policy">
-  <!-- Favicon Suite -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
-  <!-- Open Graph / WhatsApp & Social Preview Poster -->
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://upibillmaker.com/privacy-policy">
+  <meta property="og:title" content="Privacy Policy – Client-Side Data Security & AdSense Cookies | UPIBillMaker.com">
+  <meta property="og:description" content="Read the Privacy Policy of UPIBillMaker.com: 100% client-side zero-server billing architecture, localStorage usage, GA4 analytics, and Google AdSense cookie opt-out disclosures.">
   <meta property="og:image" content="https://upibillmaker.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="UPI Bill Maker – Free GST &amp; Non-GST Invoice Generator">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://upibillmaker.com/og-image.png">
-  
-  <!-- Tailwind CSS -->
+
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/lucide.min.js"></script>
+  <script>if (typeof lucide === 'undefined') { document.write('<script src="https://unpkg.com/lucide@latest"><\/script>'); }</script>
   <script src="js/share.js?v=2.2"></script>
-  
-  <!-- Google Fonts: Inter & Outfit -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
-  
   <style>
     body { font-family: 'Inter', sans-serif; }
     h1, h2, h3, h4, .font-heading { font-family: 'Outfit', sans-serif; }
@@ -59,28 +53,28 @@
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen">
 
   <!-- Header (Sticky on Mobile & Desktop) -->
-  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 no-print shadow-xs">
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50 no-print shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <!-- Brand Logo -->
       <a href="/" class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-xl bg-emerald-600 flex items-center justify-center text-white shadow-md shadow-emerald-600/20 flex-shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 shadow-emerald-600/20 flex items-center justify-center text-white shadow-md flex-shrink-0">
           <i data-lucide="qr-code" class="w-5 h-5"></i>
         </div>
         <div>
           <span class="font-heading font-extrabold text-xl text-slate-900 tracking-tight">
             UPI<span class="text-emerald-600">BillMaker</span>
           </span>
-          <p class="text-[9.5px] sm:text-[11px] text-slate-500 font-medium -mt-0.5 sm:-mt-1 block leading-tight">Free GST & Non-GST Invoice Maker</p>
+          <p class="text-[9.5px] sm:text-[11px] text-slate-500 font-medium -mt-0.5 sm:-mt-1 block leading-tight">Free GST &amp; Non-GST Invoice Maker</p>
         </div>
       </a>
 
       <!-- Clean Minimal Nav Links -->
-      <nav class="hidden md:flex items-center gap-2 text-xs font-semibold text-slate-700">
+      <nav class="hidden md:flex items-center gap-1.5 text-xs font-semibold text-slate-700" aria-label="Main Navigation">
         <a href="/" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="receipt" class="w-4 h-4 text-emerald-600"></i>
           <span>Invoice Maker</span>
         </a>
-        <a href="scanner-maker" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-purple-50 hover:text-purple-700 font-semibold flex items-center gap-1.5 transition-colors">
+        <a href="scanner-maker" class="px-3 py-1.5 rounded-lg text-slate-700 hover:text-purple-700 hover:bg-purple-50 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i>
           <span>UPI Standee Maker</span>
         </a>
@@ -92,7 +86,6 @@
             <span>All Templates</span>
             <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform"></i>
           </button>
-          
           <div class="absolute left-0 top-full pt-1.5 w-60 hidden group-hover:block z-50">
             <div class="bg-white rounded-xl shadow-xl border border-slate-200 py-2 text-xs space-y-0.5">
               <a href="/" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
@@ -115,147 +108,282 @@
               </a>
               <div class="border-t border-slate-100 my-1"></div>
               <a href="scanner-maker" class="flex items-center gap-2.5 px-3.5 py-2 text-purple-700 hover:bg-purple-50 font-medium transition-colors">
-                <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i> UPI Standee & Sticker Maker
+                <i data-lucide="scan-line" class="w-4 h-4 text-purple-600"></i> UPI Standee &amp; Sticker Maker
               </a>
             </div>
           </div>
         </div>
 
-                <a href="gst-invoicing-guide" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
-          <i data-lucide="book-open" class="w-4 h-4 text-emerald-600"></i>
-          <span>GST Guides</span>
-        </a>
+        <!-- GST & Tax Guides Dropdown -->
+        <div class="relative group">
+          <a href="guides" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
+            <i data-lucide="book-open" class="w-4 h-4 text-emerald-600"></i>
+            <span>GST Guides</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-400 group-hover:rotate-180 transition-transform"></i>
+          </a>
+          <div class="absolute left-0 top-full pt-1.5 w-64 hidden group-hover:block z-50">
+            <div class="bg-white rounded-xl shadow-xl border border-slate-200 py-2 text-xs space-y-0.5">
+              <a href="guides" class="flex items-center gap-2.5 px-3.5 py-2 border-b border-slate-100 font-bold text-emerald-800 bg-emerald-50/60 transition-colors">
+                <i data-lucide="book-open" class="w-4 h-4 text-emerald-600 shrink-0"></i> All Tax & Billing Guides Hub
+              </a>
+              <a href="gst-invoicing-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="file-check" class="w-4 h-4 text-emerald-600 shrink-0"></i> GST Invoicing Rules (Sec 31)
+              </a>
+              <a href="hsn-sac-codes-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="search" class="w-4 h-4 text-emerald-600 shrink-0"></i> HSN & SAC Code Lookup Table
+              </a>
+              <a href="kacha-vs-pakka-bill" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="scale" class="w-4 h-4 text-emerald-600 shrink-0"></i> Kacha vs Pakka Bill Legal Guide
+              </a>
+              <a href="gst-composition-scheme-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="layers" class="w-4 h-4 text-emerald-600 shrink-0"></i> Composition Scheme Bill of Supply
+              </a>
+              <a href="e-way-bill-e-invoice-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="truck" class="w-4 h-4 text-emerald-600 shrink-0"></i> E-Way Bill & E-Invoicing Limits
+              </a>
+              <a href="rent-receipt-hra-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="home" class="w-4 h-4 text-emerald-600 shrink-0"></i> HRA Rent Receipt & Sec 10(13A)
+              </a>
+              <a href="upi-merchant-payments-guide" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="qr-code" class="w-4 h-4 text-emerald-600 shrink-0"></i> Merchant UPI QR & 0% MDR Guide
+              </a>
+              <a href="small-business-billing-checklist" class="flex items-center gap-2.5 px-3.5 py-2 text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 font-medium transition-colors">
+                <i data-lucide="clipboard-check" class="w-4 h-4 text-emerald-600 shrink-0"></i> MSME Billing Audit Checklist
+              </a>
+            </div>
+          </div>
+        </div>
+
         <a href="/#faq" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100 font-semibold flex items-center gap-1.5 transition-colors">
           <i data-lucide="help-circle" class="w-4 h-4 text-slate-500"></i>
           <span>FAQs</span>
         </a>
       </nav>
 
+      <!-- Header Right: Clean Share & Mobile Menu Toggle -->
       <div class="flex items-center gap-2">
-        <!-- Website Share Button -->
-        <button type="button" onclick="shareWebsite()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg transition-colors cursor-pointer shadow-2xs" title="Share UPI Bill Maker with friends &amp; businesses">
+        <button type="button" onclick="shareWebsite()" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-lg transition-colors cursor-pointer shadow-sm" title="Share UPI Bill Maker with friends &amp; businesses">
           <i data-lucide="share-2" class="w-3.5 h-3.5 text-emerald-600"></i>
           <span>Share</span>
         </button>
+
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-700 hover:text-slate-900 hover:bg-slate-100 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 cursor-pointer" aria-label="Open Navigation Menu" aria-expanded="false">
+          <i data-lucide="menu" id="mobile-menu-icon" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer (Consistent Across All Pages) -->
+    <div id="mobile-nav-drawer" class="hidden md:hidden bg-white border-t border-slate-200 shadow-xl transition-all no-print max-h-[82vh] overflow-y-auto">
+      <div class="max-w-7xl mx-auto px-4 py-4 space-y-4">
+        <button type="button" onclick="shareWebsite(); toggleMobileMenu();" class="w-full flex items-center justify-between p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 font-bold text-xs cursor-pointer hover:bg-emerald-100/70 transition-colors">
+          <div class="flex items-center gap-2">
+            <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <i data-lucide="share-2" class="w-4 h-4"></i>
+            </div>
+            <div class="text-left">
+              <span class="text-xs font-bold block">Share UPI Bill Maker</span>
+              <span class="text-[10px] text-emerald-700 font-normal">Recommend to friends &amp; businesses</span>
+            </div>
+          </div>
+          <i data-lucide="external-link" class="w-4 h-4 text-emerald-600"></i>
+        </button>
+
+        <!-- Standee Maker Featured Banner in Mobile Menu -->
+        <a href="scanner-maker" class="flex items-center justify-between p-3 rounded-xl bg-purple-50 border border-purple-200 text-purple-900 font-bold text-xs">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-purple-600 text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+              <i data-lucide="scan-line" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span class="text-xs font-bold">UPI Scanner &amp; Standee Maker</span>
+                <span class="text-[9px] font-extrabold uppercase bg-purple-200 text-purple-800 px-1.5 py-0.5 rounded">Free</span>
+              </div>
+              <p class="text-[10px] text-purple-600 font-normal">Create printable shop counter QR standees &amp; stickers</p>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-purple-400"></i>
+        </a>
+
+        <div>
+          <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2 px-1">Billing &amp; Receipt Generators</span>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <a href="/" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-300 text-left transition-colors">
+              <i data-lucide="shopping-bag" class="w-4 h-4 text-emerald-600 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-slate-800 text-xs block">Retail & Shop</span>
+                <span class="text-[9px] text-slate-500">GST Tax & Cash Memo</span>
+              </div>
+            </a>
+            <a href="medical-bill" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-teal-50 border border-slate-200 hover:border-teal-300 text-left transition-colors">
+              <i data-lucide="activity" class="w-4 h-4 text-teal-600 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-slate-800 text-xs block">Medical / Rx</span>
+                <span class="text-[9px] text-slate-500">Chemist, OPD & Lab</span>
+              </div>
+            </a>
+            <a href="restaurant-bill" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-orange-300 text-left transition-colors">
+              <i data-lucide="utensils" class="w-4 h-4 text-orange-600 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-slate-800 text-xs block">Restaurant</span>
+                <span class="text-[9px] text-slate-500">80mm Thermal & Cafe</span>
+              </div>
+            </a>
+            <a href="hotel-receipt" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 text-left transition-colors">
+              <i data-lucide="hotel" class="w-4 h-4 text-indigo-600 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-slate-800 text-xs block">Hotel & Stay</span>
+                <span class="text-[9px] text-slate-500">Guest Folio & Lodging</span>
+              </div>
+            </a>
+            <a href="rent-receipt" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-300 text-left transition-colors">
+              <i data-lucide="home" class="w-4 h-4 text-emerald-600 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-slate-800 text-xs block">Rent (HRA Proof)</span>
+                <span class="text-[9px] text-slate-500">Sec 10(13A) IT Receipt</span>
+              </div>
+            </a>
+            <a href="tuition-receipt" class="flex items-center gap-2 p-2.5 rounded-lg bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 text-left transition-colors">
+              <i data-lucide="graduation-cap" class="w-4 h-4 text-blue-600 flex-shrink-0"></i>
+              <div>
+                <span class="font-bold text-slate-800 text-xs block">Tuition Fee</span>
+                <span class="text-[9px] text-slate-500">Coaching & Tutor Slip</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-2 px-1">
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">GST, Tax &amp; UPI Handbooks</span>
+            <a href="guides" class="text-[10px] font-bold text-emerald-700 hover:underline">View All 8 Guides →</a>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="guides" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">Guides Hub</span>
+            </a>
+            <a href="gst-invoicing-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="file-check" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">GST Rules 2026</span>
+            </a>
+            <a href="hsn-sac-codes-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">HSN & SAC Codes</span>
+            </a>
+            <a href="kacha-vs-pakka-bill" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="scale" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">Kacha vs Pakka</span>
+            </a>
+            <a href="gst-composition-scheme-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">Composition Scheme</span>
+            </a>
+            <a href="e-way-bill-e-invoice-guide" class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 hover:bg-emerald-50 border border-slate-200 text-slate-700 font-semibold text-[11px] transition-colors">
+              <i data-lucide="truck" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span class="truncate">E-Way & E-Invoice</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600 px-1">
+          <a href="about" class="hover:text-emerald-700">About Us</a>
+          <a href="contact" class="hover:text-emerald-700">Contact</a>
+          <a href="privacy-policy" class="hover:text-emerald-700">Privacy</a>
+          <a href="/#faq" onclick="toggleMobileMenu()" class="hover:text-emerald-700">FAQs</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- Content Section -->
-  <main class="flex-grow max-w-4xl mx-auto px-4 sm:px-6 py-12">
+  <main class="flex-grow max-w-4xl mx-auto w-full px-4 sm:px-6 py-10 sm:py-12">
     <div class="bg-white p-6 sm:p-10 rounded-2xl border border-slate-200 shadow-sm space-y-8 text-sm leading-relaxed text-slate-700">
-      
       <div>
         <span class="inline-block px-3 py-1 bg-emerald-50 text-emerald-800 text-xs font-bold rounded-full border border-emerald-200 mb-3">
-          Effective Date: October 14, 2026
+          Last Updated: December 6, 2026
         </span>
         <h1 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
           Privacy Policy
         </h1>
         <p class="text-base text-slate-600 mt-2">
-          At UPIBillMaker.com, we believe that your financial, business, and customer data belongs entirely to you. This policy outlines our commitment to 100% client-side privacy architecture and how third-party advertisements operate on our service.
+          At UPIBillMaker.com, protecting your commercial and personal privacy is fundamental to how our software is engineered. This policy explains what stays strictly on your device and how analytics and advertising services operate.
         </p>
       </div>
 
       <div class="border-t border-slate-100 pt-6 space-y-4">
-        <h2 class="font-heading font-bold text-xl text-slate-900">1. Core Architecture: 100% Client-Side Computing</h2>
+        <h2 class="font-heading font-bold text-xl text-slate-900">1. Core Architecture: 100% Client-Side Processing</h2>
         <p>
-          Unlike conventional SaaS billing apps, <strong>UPIBillMaker does not operate any backend database storing your generated invoices</strong>.
+          Unlike conventional cloud accounting software, <strong>UPIBillMaker.com does not maintain any server-side database of your invoices, customers, or receipts</strong>.
         </p>
         <p>
-          All invoice data fields—including your company name, GSTIN, customer name, phone number, address, line items, prices, tax calculations, and dynamic UPI QR code graphics—are computed, formatted, and rendered entirely in your own web browser's RAM memory using JavaScript and HTML5 Canvas.
+          Every value you enter—shop name, GSTIN, drug license, customer name, phone number, Aadhaar (optional), bank details, UPI VPA ID, line items, and totals—is computed and rendered entirely inside your browser using JavaScript and HTML5 Canvas. When you save a PNG or PDF, the file is generated locally on your processor and never uploaded to our servers.
         </p>
-        <p>
-          When you click "Save PNG" or "Print / PDF", the file is generated locally on your processor. <strong>No invoice content is ever uploaded, transmitted, or logged to our servers.</strong>
-        </p>
-
-        <!-- Zero Server Storage & Top Security Reassurance Box -->
-        <div class="rounded-xl bg-gradient-to-r from-emerald-950 via-slate-900 to-teal-950 border border-emerald-500/40 p-4 sm:p-5 text-white shadow-md my-4">
-          <div class="flex items-start sm:items-center gap-3">
-            <div class="w-10 h-10 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-emerald-400 flex items-center justify-center shrink-0">
-              <i data-lucide="shield-check" class="w-6 h-6"></i>
-            </div>
-            <div class="space-y-1">
-              <div class="flex items-center gap-2 flex-wrap">
-                <span class="font-heading font-extrabold text-white text-sm">100% Private &amp; Zero Server Storage</span>
-                <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-emerald-500/25 text-emerald-300 border border-emerald-400/40">
-                  Top Security
-                </span>
-              </div>
-              <p class="text-xs text-slate-300 leading-relaxed">
-                <strong class="text-white">Data Privacy Guarantee:</strong> Your billing data (customer names, phone numbers, bill totals, banking/UPI details, and GSTIN) is never uploaded or saved to any external server or database. All data stays strictly inside your local device browser (Local Storage). <span class="text-emerald-400 font-semibold">Zero Cloud Upload • Zero Tracking • 100% Client-Side Safe.</span>
-              </p>
-            </div>
-          </div>
-        </div>
       </div>
 
       <div class="border-t border-slate-100 pt-6 space-y-4">
-        <h2 class="font-heading font-bold text-xl text-slate-900">2. Browser LocalStorage</h2>
+        <h2 class="font-heading font-bold text-xl text-slate-900">2. Browser LocalStorage Preferences</h2>
         <p>
-          To save you time on repeat visits, UPIBillMaker utilizes your browser's built-in <code>window.localStorage</code> to store:
+          To prevent repetitive typing across sessions, UPIBillMaker stores optional settings locally inside your browser's <code class="bg-slate-100 px-1 rounded">window.localStorage</code>, such as:
         </p>
         <ul class="list-disc pl-5 space-y-1.5 text-slate-600">
-          <li>Your business name and address</li>
-          <li>Your default UPI Virtual Payment Address (VPA)</li>
-          <li>Your uploaded business logo (stored as a local Base64 string)</li>
-          <li>Your last selected bill format preference</li>
+          <li>Saved business profile name, address, state code, and default GST settings</li>
+          <li>Your UPI ID, custom quick-add item buttons, and active draft recovery</li>
+          <li>Uploaded shop logo / signature (stored strictly locally as Base64 data)</li>
         </ul>
         <p>
-          This data never leaves your device. You can clear this information at any time by clicking the "Clear" button in the form or clearing your browser cookies and site data.
+          You can wipe this local data anytime via the "Clear" button on any form or by clearing Site Data in your browser settings.
         </p>
       </div>
 
       <div class="border-t border-slate-100 pt-6 space-y-4">
-        <h2 class="font-heading font-bold text-xl text-slate-900">3. Third-Party Advertising & Cookie Policy (Google AdSense)</h2>
+        <h2 class="font-heading font-bold text-xl text-slate-900">3. Third-Party Advertising &amp; Cookies (Google AdSense)</h2>
         <p>
-          To maintain UPIBillMaker as a free public utility with zero paywalls, we display digital advertisements provided by third-party advertising partners, principally <strong>Google AdSense</strong>.
+          To keep all tools and guides free for Indian businesses with zero paywalls, UPIBillMaker.com partners with <strong>Google AdSense</strong> and Google-certified ad networks to display advertisements.
         </p>
         <ul class="list-disc pl-5 space-y-2 text-slate-600">
-          <li>Google and third-party ad vendors use cookies to serve ads based on a user's prior visits to this website or other websites across the Internet.</li>
-          <li>Google's use of advertising cookies enables it and its partners to serve ads to users based on their visit to our site and/or other sites on the Internet.</li>
-          <li>Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-semibold">Google Ads Settings</a>.</li>
-          <li>Alternatively, users can opt out of third-party vendors' use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-semibold">aboutads.info</a>.</li>
+          <li>Third-party vendors, including Google, use cookies (such as the Google advertising / DoubleClick cookie) to serve ads based on a user's prior visits to UPIBillMaker.com or other websites across the Internet.</li>
+          <li>Google's use of advertising cookies enables it and its partners to serve personalized ads to you based on your browsing visits across websites.</li>
+          <li>You can opt out of personalized advertising at any time by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-semibold">Google Ads Settings</a> (<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline">adssettings.google.com</a>) and learn more at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-semibold">Google Advertising Privacy &amp; Terms</a>.</li>
+          <li>Alternatively, you may opt out of certain third-party vendors' personalized advertising cookies via the Digital Advertising Alliance at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-emerald-700 underline font-semibold">aboutads.info/choices</a>.</li>
         </ul>
       </div>
 
       <div class="border-t border-slate-100 pt-6 space-y-4">
-        <h2 class="font-heading font-bold text-xl text-slate-900">4. Web Analytics & Server Logs</h2>
+        <h2 class="font-heading font-bold text-xl text-slate-900">4. Google Analytics (GA4) &amp; Hosting Logs</h2>
         <p>
-          Like all standard web servers, our web hosting provider may automatically log standard non-personally identifiable request metadata such as browser user-agent, IP address, referring URL, and page request timestamps. This data is strictly used for DDOS mitigation, server uptime diagnostics, and security monitoring.
+          We use <strong>Google Analytics 4</strong> (<code class="bg-slate-100 px-1 rounded">G-L1T8R48M8S</code>) to understand aggregate, anonymized page performance (such as which invoice templates or GST guides are most visited, device categories, and general region) so we can prioritize improvements. Google Analytics does not receive the contents of the bills or receipts you type into the forms. Standard CDN/hosting infrastructure logs (IP metadata, user-agent) are processed briefly for security and DDoS protection.
         </p>
       </div>
 
       <div class="border-t border-slate-100 pt-6 space-y-4">
-        <h2 class="font-heading font-bold text-xl text-slate-900">5. Compliance with Indian IT Act 2000 & Digital Personal Data Protection (DPDP) Act</h2>
+        <h2 class="font-heading font-bold text-xl text-slate-900">5. Alignment with Indian IT Act &amp; DPDPA 2023</h2>
         <p>
-          Because we do not collect, process, or store personal sensitive data on centralized servers, our application guarantees privacy by design, fully aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act (DPDPA), 2023.
+          Because our invoicing application follows a strict zero-server-collection architecture, commercial customer data entered into invoice fields remains exclusively under the user's own custody and control, aligned with India's Information Technology Act, 2000 and the Digital Personal Data Protection Act (DPDPA), 2023.
         </p>
       </div>
 
       <div class="border-t border-slate-100 pt-6 space-y-3">
-        <h2 class="font-heading font-bold text-xl text-slate-900">6. Contact Us</h2>
+        <h2 class="font-heading font-bold text-xl text-slate-900">6. Contact for Privacy Questions</h2>
         <p>
-          For any questions regarding this Privacy Policy or data privacy questions, please contact our Data Protection Officer at:
+          If you have any questions about this Privacy Policy, cookies, or third-party data disclosures, email our privacy desk at:
         </p>
         <p class="font-mono text-emerald-700 font-bold">
           <a href="mailto:privacy@upibillmaker.com" class="hover:underline">privacy@upibillmaker.com</a>
         </p>
         <p class="text-xs text-slate-500">
-          For general support, billing questions, or feedback, you can reach our team at: <a href="mailto:contactus@upibillmaker.com" class="text-emerald-700 font-bold hover:underline font-mono">contactus@upibillmaker.com</a>
+          General inquiries: <a href="mailto:contactus@upibillmaker.com" class="text-emerald-700 font-bold hover:underline font-mono">contactus@upibillmaker.com</a>
         </p>
       </div>
-
     </div>
   </main>
 
-  <!-- Footer -->
-    <!-- Universal Standardized Footer -->
+  <!-- Universal Standardized Footer -->
   <footer class="bg-slate-900 text-slate-400 text-xs py-12 border-t border-slate-800 no-print mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 mb-8">
         <!-- Col 1: Brand & Security -->
-        <div class="space-y-3 md:col-span-1">
+        <div class="space-y-3 sm:col-span-2 md:col-span-1">
           <div class="flex items-center gap-2 text-white font-heading font-extrabold text-lg">
             <div class="w-7 h-7 rounded-lg bg-emerald-600 flex items-center justify-center text-white">
               <i data-lucide="qr-code" class="w-4 h-4"></i>
@@ -263,7 +391,7 @@
             <span>UPI<span class="text-emerald-500">BillMaker</span></span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
-            India's leading 100% free, client-side digital billing platform with auto-pay UPI QR codes.
+            India's 100% free, client-side digital billing utility &amp; GST resource platform with auto-pay UPI QR codes.
           </p>
           <div class="pt-1">
             <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[10px] font-semibold bg-emerald-950/60 text-emerald-400 border border-emerald-800/50">
@@ -277,61 +405,91 @@
         <div>
           <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Billing Tools</h4>
           <ul class="space-y-2 text-xs">
-            <li><a href="/" class="hover:text-white transition-colors">Shop & GST Tax Invoice</a></li>
-            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee & QR Maker</a></li>
-            <li><a href="medical-bill" class="hover:text-white transition-colors">Pharmacy & Medical Bill</a></li>
-            <li><a href="restaurant-bill" class="hover:text-white transition-colors">Restaurant & Cafe Slip</a></li>
-            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel & Stay Folio</a></li>
+            <li><a href="/" class="hover:text-white transition-colors">Shop &amp; GST Tax Invoice</a></li>
+            <li><a href="scanner-maker" class="hover:text-white transition-colors">Standee &amp; QR Maker</a></li>
+            <li><a href="medical-bill" class="hover:text-white transition-colors">Pharmacy &amp; Medical Bill</a></li>
+            <li><a href="restaurant-bill" class="hover:text-white transition-colors">Restaurant &amp; Cafe Slip</a></li>
+            <li><a href="hotel-receipt" class="hover:text-white transition-colors">Hotel &amp; Stay Folio</a></li>
             <li><a href="rent-receipt" class="hover:text-white transition-colors">House Rent Receipt (HRA)</a></li>
-            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition & Coaching Slip</a></li>
+            <li><a href="tuition-receipt" class="hover:text-white transition-colors">Tuition &amp; Coaching Slip</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Compliance & Guides -->
+        <!-- Col 3: GST & Tax Guides -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Invoicing Guides</h4>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Tax &amp; GST Guides</h4>
           <ul class="space-y-2 text-xs">
-            <li><a href="gst-invoicing-guide" class="hover:text-white transition-colors">GST Invoicing Rules 2026</a></li>
-            <li><a href="kacha-vs-pakka-bill" class="hover:text-white transition-colors">Kacha vs Pakka Bill Legal Guide</a></li>
-            <li><a href="rent-receipt-hra-guide" class="hover:text-white transition-colors">HRA Rent Receipt Blueprint</a></li>
-            <li><a href="/#faq" class="hover:text-white transition-colors">Billing & UPI FAQs</a></li>
-            <li><a href="/#data-security" class="hover:text-white transition-colors">Data Privacy Guarantee</a></li>
+            <li><a href="guides" class="hover:text-white text-emerald-400 font-semibold transition-colors">All Knowledge Guides Hub</a></li>
+            <li><a href="gst-invoicing-guide" class="hover:text-white transition-colors">GST Invoicing Rules (Sec 31)</a></li>
+            <li><a href="hsn-sac-codes-guide" class="hover:text-white transition-colors">HSN &amp; SAC Code Lookup</a></li>
+            <li><a href="kacha-vs-pakka-bill" class="hover:text-white transition-colors">Kacha vs Pakka Bill Guide</a></li>
+            <li><a href="gst-composition-scheme-guide" class="hover:text-white transition-colors">Composition Bill of Supply</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Legal & Policies -->
+        <!-- Col 4: Business Resources -->
         <div>
-          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Legal & Company</h4>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">MSME Handbooks</h4>
           <ul class="space-y-2 text-xs">
-            <li><a href="about" class="hover:text-white transition-colors">About Us & Mission</a></li>
+            <li><a href="e-way-bill-e-invoice-guide" class="hover:text-white transition-colors">E-Way Bill &amp; E-Invoice Rules</a></li>
+            <li><a href="rent-receipt-hra-guide" class="hover:text-white transition-colors">HRA Rent Receipt &amp; Sec 10(13A)</a></li>
+            <li><a href="upi-merchant-payments-guide" class="hover:text-white transition-colors">Merchant UPI &amp; 0% MDR Guide</a></li>
+            <li><a href="small-business-billing-checklist" class="hover:text-white transition-colors">Billing &amp; Audit Checklist</a></li>
+            <li><a href="/#faq" class="hover:text-white transition-colors">Billing &amp; UPI FAQs</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: Legal & Contact -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Company &amp; Legal</h4>
+          <ul class="space-y-2 text-xs mb-3">
+            <li><a href="about" class="hover:text-white transition-colors">About Us &amp; Architecture</a></li>
+            <li><a href="contact" class="hover:text-white transition-colors">Contact &amp; Support</a></li>
             <li><a href="privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a></li>
             <li><a href="terms" class="hover:text-white transition-colors">Terms of Service</a></li>
             <li><a href="disclaimer" class="hover:text-white transition-colors">Legal Disclaimer</a></li>
-            <li><a href="contact" class="hover:text-white transition-colors">Contact Support</a></li>
           </ul>
-        </div>
-
-        <!-- Col 5: Help & Privacy -->
-        <div>
-          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Support & Privacy</h4>
-          <p class="text-xs text-slate-400 mb-2 leading-relaxed">
-            100% private. All invoice computations occur client-side in your browser.
-          </p>
-          <div class="space-y-1 text-xs">
-            <p><span class="text-slate-500">General:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
+          <div class="space-y-1 text-[11px] pt-2 border-t border-slate-800">
+            <p><span class="text-slate-500">Email:</span> <a href="mailto:contactus@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">contactus@upibillmaker.com</a></p>
             <p><span class="text-slate-500">Privacy:</span> <a href="mailto:privacy@upibillmaker.com" class="text-emerald-400 hover:underline font-mono">privacy@upibillmaker.com</a></p>
           </div>
         </div>
       </div>
 
       <div class="pt-8 border-t border-slate-800 text-center text-slate-500 text-[11px]">
-        <p>© 2026 UPIBillMaker.com. All rights reserved. Free tool built for Indian shopkeepers, freelancers, and businesses.</p>
+        <p>© 2026 UPIBillMaker.com. All rights reserved. Built as an independent client-side digital invoicing utility for Indian small businesses.</p>
       </div>
     </div>
   </footer>
 
+
   <script>
-    if (window.lucide) lucide.createIcons();
+    function toggleMobileMenu() {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (!drawer) return;
+      var isHidden = drawer.classList.contains('hidden');
+      if (isHidden) {
+        drawer.classList.remove('hidden');
+        if (btn) {
+          btn.setAttribute('aria-expanded', 'true');
+          btn.innerHTML = '<i data-lucide="x" id="mobile-menu-icon" class="w-5 h-5"></i>';
+        }
+      } else {
+        drawer.classList.add('hidden');
+        if (btn) {
+          btn.setAttribute('aria-expanded', 'false');
+          btn.innerHTML = '<i data-lucide="menu" id="mobile-menu-icon" class="w-5 h-5"></i>';
+        }
+      }
+      if (window.lucide && typeof lucide.createIcons === 'function') {
+        lucide.createIcons();
+      }
+    }
+    window.toggleMobileMenu = toggleMobileMenu;
+    if (window.lucide && typeof lucide.createIcons === 'function') {
+      lucide.createIcons();
+    }
   </script>
 </body>
 </html>
