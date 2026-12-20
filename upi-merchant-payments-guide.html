@@ -37,7 +37,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://upibillmaker.com/og-image.png">
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Static Production Tailwind CSS -->
+  <link rel="stylesheet" href="css/tailwind.min.css?v=1.0">
   <script src="js/lucide.min.js"></script>
   <script>if (typeof lucide === 'undefined') { document.write('<script src="https://unpkg.com/lucide@latest"><\/script>'); }</script>
   <script src="js/share.js?v=2.2"></script>
@@ -65,8 +66,66 @@
       }
     },
     "datePublished": "2026-10-16",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-20"
   }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is UPIBillMaker's custom QR standee completely free to print?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Unlike branded payment soundboxes or proprietary fintech standees that lock you into monthly rentals or specific apps, our Standee Maker exports universal NPCI QRs linked directly to your own bank VPA with zero ongoing charges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do some UPI apps fail when scanning a personal VPA with &am= (amount)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NPCI restricts automated gallery-image uploads (scanning an image saved in phone gallery) for certain high-value transfers above ₹2,000 on unverified personal P2P handles due to anti-phishing limits. Scanning a printed physical QR or live camera screen works up to full ₹1 Lakh limits, while registered P2M merchant VPAs allow higher limits smoothly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change my shop bank account without printing a whole new physical acrylic stand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you use a bank/app VPA, updating the linked primary bank account inside BHIM/GPay/PhonePe Merchant keeps the same VPA working—or you can generate an updated A5 PDF printout on UPIBillMaker in under 20 seconds and slide it into your existing acrylic standee."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://upibillmaker.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "GST & Billing Guides",
+      "item": "https://upibillmaker.com/guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Merchant UPI QR Guide",
+      "item": "https://upibillmaker.com/upi-merchant-payments-guide"
+    }
+  ]
+}
   </script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen">
@@ -332,7 +391,7 @@
             <i data-lucide="qr-code" class="w-3.5 h-3.5 text-purple-600"></i>
             <span>Digital Payments Guide</span>
           </span>
-          <span class="text-xs text-slate-500">Updated: December 6, 2026</span>
+          <span class="text-xs text-slate-500">Updated: December 20, 2026</span>
           <span class="text-xs text-slate-400">•</span>
           <span class="text-xs text-slate-500">8 Min Read</span>
         </div>

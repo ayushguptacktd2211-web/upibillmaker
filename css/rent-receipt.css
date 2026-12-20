@@ -1,0 +1,299 @@
+html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    input, select, textarea {
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    input[type="date"], input[type="time"] {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      min-width: 0 !important;
+      max-width: 100% !important;
+      display: block;
+      width: 100%;
+      min-height: 42px !important;
+      height: 42px !important;
+      line-height: 42px !important;
+      border-radius: 0.5rem !important;
+      background-color: #ffffff !important;
+      box-sizing: border-box !important;
+    }
+    input[type="date"]::-webkit-date-and-time-value, 
+    input[type="time"]::-webkit-date-and-time-value {
+      min-height: 38px !important;
+      height: 38px !important;
+      line-height: 38px !important;
+      text-align: left !important;
+      display: flex !important;
+      align-items: center !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    @media screen and (max-width: 767px) {
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    }
+
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, .font-heading { font-family: 'Outfit', sans-serif; }
+    .font-signature {
+      font-family: 'Dancing Script', cursive;
+      font-variant-ligatures: none;
+      -webkit-font-variant-ligatures: none;
+    }
+    .editable-field:hover {
+      outline: 1.5px dashed #059669;
+      outline-offset: 2px;
+      cursor: text;
+    }
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        transition: none !important;
+        -webkit-transition: none !important;
+        animation: none !important;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      /* Hide all non-printable UI elements cleanly with display:none */
+      header, footer, nav, section, .no-print, #col-form,
+      .ad-banner-slot, .adsbygoogle, #floating-view-btn, .lg\:hidden,
+      #logo-maker-modal, #quick-items-modal, #custom-template-modal,
+      #website-share-modal, #bill-share-modal, #download-toast, #mobile-nav-drawer,
+      button, input, select, textarea, datalist {
+        display: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      main, #col-preview {
+        display: block !important;
+        position: static !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        float: none !important;
+      }
+      /* Strip paper mat container: eliminate outer grey background, border, inner shadow, and padding */
+      #rent-preview-viewport {
+        background: transparent !important;
+        background-color: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        display: block !important;
+        position: static !important;
+        contain: none !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+      }
+      /* Authentic Rent Receipt sheet: spans full printable A4 page with crisp authentic emerald border */
+      #rent-receipt-preview,
+      div#rent-receipt-preview {
+        display: flex !important;
+        flex-direction: column !important;
+        position: static !important;
+        margin: 6mm auto !important;
+        padding: 6mm 8mm !important;
+        width: 190mm !important;
+        max-width: 190mm !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+        transform-origin: initial !important;
+        -webkit-transform-origin: initial !important;
+        box-shadow: none !important;
+        border: 2px solid #065f46 !important;
+        border-radius: 0 !important;
+        background: #ffffff !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+        overflow: visible !important;
+      }
+      #rent-receipt-preview #sec-bottom-ledger {
+        margin-top: auto !important;
+      }
+      #rent-receipt-preview table,
+      #rent-receipt-preview tr,
+      #rent-receipt-preview td,
+      #rent-receipt-preview th,
+      #rent-receipt-preview #sec-bottom-ledger,
+      #rent-receipt-preview #sec-landlord-sig-block {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .page-break-avoid {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .editable-field, .editable-field:hover, .editable-field:focus {
+        background: transparent !important;
+        box-shadow: none !important;
+        outline: none !important;
+      }
+    }
+
+    /* Mobile Fit Viewport & Responsive Preview */
+    #rent-preview-viewport {
+      width: 100%;
+      position: relative;
+          }
+    #rent-preview-viewport.is-fit-screen {
+      overflow: hidden !important;
+    }
+    #rent-preview-viewport.is-scrollable {
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    body.input-is-focused #floating-view-btn {
+      opacity: 0 !important;
+      pointer-events: none !important;
+      transform: translateY(20px) scale(0.9) !important;
+    }
+    #floating-view-btn {
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    /* Section Hiding Classes */
+    #rent-receipt-preview.hide-sec-pan #prev-pan-row { display: none !important; }
+    #rent-receipt-preview.hide-sec-address #prev-address-box { display: none !important; }
+    #rent-receipt-preview.hide-sec-words #prev-words-row { display: none !important; }
+    #rent-receipt-preview.hide-sec-stamp #sec-stamp-box { display: none !important; }
+    #rent-receipt-preview.hide-sec-qr #prev-rent-qr-block { display: none !important; }
+    #rent-receipt-preview.hide-sec-sig #sec-landlord-sig-block { display: none !important; }
+    #rent-receipt-preview.hide-sec-status #prev-rent-status-badge { display: none !important; }
+
+    /* Quick Remove Hover Buttons */
+    .sec-hide-btn {
+      opacity: 0;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      cursor: pointer;
+    }
+    .bill-section-wrapper:hover .sec-hide-btn {
+      opacity: 0.85;
+    }
+    .sec-hide-btn:hover {
+      opacity: 1 !important;
+      transform: scale(1.1);
+    }
+    @media print {
+      .sec-hide-btn, #section-customizer-drawer {
+        display: none !important;
+      }
+    /* Authentic Rent Formats & Themes */
+    #rent-receipt-preview.format-hra {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #047857 !important;
+    }
+    #rent-receipt-preview.format-residential {
+      max-width: 620px;
+      margin: 0 auto;
+      border: 2px solid #065f46 !important;
+      border-radius: 8px;
+    }
+    #rent-receipt-preview.format-commercial {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #1e293b !important;
+    }
+
+    #rent-receipt-preview.theme-emerald {
+      border-color: #047857 !important;
+    }
+    #rent-receipt-preview.theme-emerald .rent-badge {
+      background: #064e3b !important;
+      border-color: #047857 !important;
+      color: #ecfdf5 !important;
+    }
+    #rent-receipt-preview.theme-emerald .rent-heading {
+      color: #064e3b !important;
+    }
+    #rent-receipt-preview.theme-emerald .rent-accent-border {
+      border-color: #047857 !important;
+    }
+
+    #rent-receipt-preview.theme-stamp {
+      border-color: #991b1b !important;
+    }
+    #rent-receipt-preview.theme-stamp .rent-badge {
+      background: #7f1d1d !important;
+      border-color: #991b1b !important;
+      color: #fef2f2 !important;
+    }
+    #rent-receipt-preview.theme-stamp .rent-heading {
+      color: #7f1d1d !important;
+    }
+    #rent-receipt-preview.theme-stamp .rent-accent-border {
+      border-color: #991b1b !important;
+    }
+
+    #rent-receipt-preview.theme-slate {
+      border-color: #334155 !important;
+    }
+    #rent-receipt-preview.theme-slate .rent-badge {
+      background: #1e293b !important;
+      border-color: #334155 !important;
+      color: #f8fafc !important;
+    }
+    #rent-receipt-preview.theme-slate .rent-heading {
+      color: #1e293b !important;
+    }
+    #rent-receipt-preview.theme-slate .rent-accent-border {
+      border-color: #334155 !important;
+    }
+
+    #rent-receipt-preview.theme-mono {
+      border-color: #0f172a !important;
+    }
+    #rent-receipt-preview.theme-mono .rent-badge {
+      background: #0f172a !important;
+      border-color: #0f172a !important;
+      color: #ffffff !important;
+    }
+    #rent-receipt-preview.theme-mono .rent-heading {
+      color: #0f172a !important;
+    }
+    #rent-receipt-preview.theme-mono .rent-accent-border {
+      border-color: #0f172a !important;
+    }

@@ -37,7 +37,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://upibillmaker.com/og-image.png">
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Static Production Tailwind CSS -->
+  <link rel="stylesheet" href="css/tailwind.min.css?v=1.0">
   <script src="js/lucide.min.js"></script>
   <script>if (typeof lucide === 'undefined') { document.write('<script src="https://unpkg.com/lucide@latest"><\/script>'); }</script>
   <script src="js/share.js?v=2.2"></script>
@@ -49,6 +50,61 @@
     body { font-family: 'Inter', sans-serif; }
     h1, h2, h3, h4, .font-heading { font-family: 'Outfit', sans-serif; }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact UPIBillMaker Support",
+    "url": "https://upibillmaker.com/contact",
+    "dateModified": "2026-12-20",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "UPIBillMaker",
+      "url": "https://upibillmaker.com/",
+      "email": "contactus@upibillmaker.com"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you recover a lost invoice I made last week?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Because UPIBillMaker is 100% client-side with zero cloud database, we never have access to your invoices. Once you clear your browser cache or switch devices, unsaved drafts cannot be retrieved by us—please save important bills as PDF on your device immediately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I report a PDF or 80mm thermal alignment bug?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email contactus@upibillmaker.com with your browser name (Chrome/Safari), device type, paper size (A4 vs 80mm), and a brief screenshot so we can fix CSS print breakpoints cleanly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is UPIBillMaker connected to NPCI, GPay, or PhonePe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. UPIBillMaker is an independent utility. We do not process payments, settle bank funds, or verify KYC. All QR codes use the standard upi://pay URI scheme recognized directly by Indian banking apps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I request a new trade-specific template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Let us know which industry fields you need (for example: automobile job card, courier slip, pathology report, or jeweler valuation memo) and we review community requests for future updates."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen">
 

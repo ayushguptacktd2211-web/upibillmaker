@@ -37,7 +37,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://upibillmaker.com/og-image.png">
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Static Production Tailwind CSS -->
+  <link rel="stylesheet" href="css/tailwind.min.css?v=1.0">
   <script src="js/lucide.min.js"></script>
   <script>if (typeof lucide === 'undefined') { document.write('<script src="https://unpkg.com/lucide@latest"><\/script>'); }</script>
   <script src="js/share.js?v=2.2"></script>
@@ -65,8 +66,74 @@
       }
     },
     "datePublished": "2026-10-16",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-20"
   }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can an invoice generated on UPIBillMaker be used to generate an E-Way Bill?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for businesses below the ₹5 Crore e-Invoicing threshold! Simply issue your compliant GST Tax Invoice (with HSN codes, GSTINs, and invoice number) on UPIBillMaker, then enter those exact invoice fields into ewaybillgst.gov.in to obtain your 12-digit EWB number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an E-Way Bill apply to pure services like software consulting or hotel stays?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Rule 138 applies exclusively to the physical movement of goods . Pure service bills (SAC codes for IT consulting, tuition fees, hospitality stays, or professional advisory exceeding ₹50,000) never require an E-Way Bill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I forget to cancel a wrong E-Way Bill?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If goods were never dispatched or an order got cancelled before removal, you can cancel the E-Way Bill on the portal within 24 hours of generation (provided it hasn't been verified in transit by an officer). After 24 hours, it cannot be cancelled, though the buyer can reject it within 72 hours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are Composition dealers required to generate E-Way Bills above ₹50,000?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! Even though Composition traders pay 1% flat tax and issue a Bill of Supply, Rule 138 still mandates an E-Way Bill whenever consignment value of taxable goods moved via motorized transport exceeds ₹50,000."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://upibillmaker.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "GST & Billing Guides",
+      "item": "https://upibillmaker.com/guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "E-Way Bill & E-Invoicing Guide",
+      "item": "https://upibillmaker.com/e-way-bill-e-invoice-guide"
+    }
+  ]
+}
   </script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white flex flex-col min-h-screen">
@@ -332,7 +399,7 @@
             <i data-lucide="truck" class="w-3.5 h-3.5 text-orange-600"></i>
             <span>Logistics & B2B Compliance</span>
           </span>
-          <span class="text-xs text-slate-500">Updated: December 6, 2026</span>
+          <span class="text-xs text-slate-500">Updated: December 20, 2026</span>
           <span class="text-xs text-slate-400">•</span>
           <span class="text-xs text-slate-500">8 Min Read</span>
         </div>

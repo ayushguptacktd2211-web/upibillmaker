@@ -1,0 +1,328 @@
+html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    input, select, textarea {
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    input[type="date"], input[type="time"] {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      min-width: 0 !important;
+      max-width: 100% !important;
+      display: block;
+      width: 100%;
+      min-height: 42px !important;
+      height: 42px !important;
+      line-height: 42px !important;
+      border-radius: 0.5rem !important;
+      background-color: #ffffff !important;
+      box-sizing: border-box !important;
+    }
+    input[type="date"]::-webkit-date-and-time-value, 
+    input[type="time"]::-webkit-date-and-time-value {
+      min-height: 38px !important;
+      height: 38px !important;
+      line-height: 38px !important;
+      text-align: left !important;
+      display: flex !important;
+      align-items: center !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    @media screen and (max-width: 767px) {
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    }
+
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, .font-heading { font-family: 'Outfit', sans-serif; }
+    .font-signature {
+      font-family: 'Dancing Script', cursive;
+      font-variant-ligatures: none;
+      -webkit-font-variant-ligatures: none;
+    }
+    .editable-field:hover {
+      outline: 1.5px dashed #4f46e5;
+      outline-offset: 2px;
+      cursor: text;
+    }
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        transition: none !important;
+        -webkit-transition: none !important;
+        animation: none !important;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      /* Hide all non-printable UI elements cleanly with display:none */
+      header, footer, nav, section, .no-print, #col-form,
+      .ad-banner-slot, .adsbygoogle, #floating-view-btn, .lg\:hidden,
+      #logo-maker-modal, #quick-items-modal, #custom-template-modal,
+      #website-share-modal, #bill-share-modal, #download-toast, #mobile-nav-drawer,
+      button, input, select, textarea, datalist {
+        display: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      main, #col-preview {
+        display: block !important;
+        position: static !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        float: none !important;
+      }
+      /* Strip paper mat container: eliminate outer grey background, border, inner shadow, and padding */
+      #hotel-preview-viewport {
+        background: transparent !important;
+        background-color: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        display: block !important;
+        position: static !important;
+        contain: none !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+      }
+      /* Authentic Hotel Bill sheet: spans full printable A4 page with crisp authentic dark border */
+      #hotel-bill-preview,
+      div#hotel-bill-preview {
+        display: flex !important;
+        flex-direction: column !important;
+        position: static !important;
+        margin: 6mm auto !important;
+        padding: 6mm 8mm !important;
+        width: 190mm !important;
+        max-width: 190mm !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+        transform-origin: initial !important;
+        -webkit-transform-origin: initial !important;
+        box-shadow: none !important;
+        border: 2px solid #0f172a !important;
+        border-radius: 0 !important;
+        background: #ffffff !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+        overflow: visible !important;
+      }
+      #hotel-bill-preview #sec-bottom-ledger {
+        margin-top: auto !important;
+      }
+      #hotel-bill-preview table,
+      #hotel-bill-preview tr,
+      #hotel-bill-preview td,
+      #hotel-bill-preview th,
+      #hotel-bill-preview #sec-bottom-ledger,
+      #hotel-bill-preview #sec-hotel-signatures {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .page-break-avoid {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .editable-field, .editable-field:hover, .editable-field:focus {
+        background: transparent !important;
+        box-shadow: none !important;
+        outline: none !important;
+      }
+    }
+
+    /* Mobile Fit Viewport & Responsive Preview */
+    #hotel-preview-viewport {
+      width: 100%;
+      position: relative;
+          }
+    #hotel-preview-viewport.is-fit-screen {
+      overflow: hidden !important;
+    }
+    #hotel-preview-viewport.is-scrollable {
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    body.input-is-focused #floating-view-btn {
+      opacity: 0 !important;
+      pointer-events: none !important;
+      transform: translateY(20px) scale(0.9) !important;
+    }
+    #floating-view-btn {
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    /* Table Column Hiding Classes */
+    #hotel-bill-preview.hide-col-sno .col-sno { display: none !important; }
+    #hotel-bill-preview.hide-col-sac .col-sac { display: none !important; }
+    #hotel-bill-preview.hide-col-qty .col-qty { display: none !important; }
+    #hotel-bill-preview.hide-col-rate .col-rate { display: none !important; }
+
+    /* Quick Remove Hover Buttons */
+    .col-hide-btn {
+      opacity: 0;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      cursor: pointer;
+    }
+    th:hover .col-hide-btn {
+      opacity: 0.9;
+    }
+    .col-hide-btn:hover {
+      opacity: 1 !important;
+      transform: scale(1.15);
+    }
+    .sec-hide-btn {
+      opacity: 0;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      cursor: pointer;
+    }
+    .bill-section-wrapper:hover .sec-hide-btn {
+      opacity: 0.85;
+    }
+    .sec-hide-btn:hover {
+      opacity: 1 !important;
+      transform: scale(1.1);
+    }
+    @media print {
+      .col-hide-btn, .sec-hide-btn, #section-customizer-drawer {
+        display: none !important;
+      }
+    }
+
+    /* =========================================================================
+       Authentic Hotel Bill Formats & Themes
+       ========================================================================= */
+    #hotel-bill-preview.format-resort {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #1e3a8a !important;
+    }
+    #hotel-bill-preview.format-homestay {
+      max-width: 660px;
+      margin: 0 auto;
+      border: 2px solid #92400e !important;
+      border-radius: 8px;
+    }
+    #hotel-bill-preview.format-express {
+      max-width: 580px;
+      margin: 0 auto;
+      border: 2px solid #334155 !important;
+    }
+
+    #hotel-bill-preview.theme-heritage {
+      border-color: #1e3a8a !important;
+    }
+    #hotel-bill-preview.theme-heritage .hotel-badge {
+      background: #eff6ff !important;
+      border-color: #bfdbfe !important;
+      color: #1e3a8a !important;
+    }
+    #hotel-bill-preview.theme-heritage thead tr {
+      background: #1e3a8a !important;
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-heritage thead th {
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-heritage .hotel-total-accent {
+      color: #1e3a8a !important;
+    }
+
+    #hotel-bill-preview.theme-slate {
+      border-color: #334155 !important;
+    }
+    #hotel-bill-preview.theme-slate .hotel-badge {
+      background: #f8fafc !important;
+      border-color: #cbd5e1 !important;
+      color: #334155 !important;
+    }
+    #hotel-bill-preview.theme-slate thead tr {
+      background: #334155 !important;
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-slate thead th {
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-slate .hotel-total-accent {
+      color: #334155 !important;
+    }
+
+    #hotel-bill-preview.theme-emerald {
+      border-color: #047857 !important;
+    }
+    #hotel-bill-preview.theme-emerald .hotel-badge {
+      background: #ecfdf5 !important;
+      border-color: #a7f3d0 !important;
+      color: #047857 !important;
+    }
+    #hotel-bill-preview.theme-emerald thead tr {
+      background: #047857 !important;
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-emerald thead th {
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-emerald .hotel-total-accent {
+      color: #047857 !important;
+    }
+
+    #hotel-bill-preview.theme-mono {
+      border-color: #0f172a !important;
+    }
+    #hotel-bill-preview.theme-mono .hotel-badge {
+      background: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    #hotel-bill-preview.theme-mono thead tr {
+      background: #0f172a !important;
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-mono thead th {
+      color: #ffffff !important;
+    }
+    #hotel-bill-preview.theme-mono .hotel-total-accent {
+      color: #0f172a !important;
+    }

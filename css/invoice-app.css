@@ -1,0 +1,838 @@
+html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    #tool-section {
+      width: 100%;
+      max-width: 64rem !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      box-sizing: border-box;
+    }
+    #col-main-preview, #col-main-form, #invoice-preview-viewport {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    input, select, textarea {
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    input[type="date"], input[type="time"] {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      min-width: 0 !important;
+      max-width: 100% !important;
+      display: block;
+      width: 100%;
+      min-height: 42px !important;
+      height: 42px !important;
+      line-height: 42px !important;
+      border-radius: 0.5rem !important;
+      background-color: #ffffff !important;
+      box-sizing: border-box !important;
+    }
+    input[type="date"]::-webkit-date-and-time-value, 
+    input[type="time"]::-webkit-date-and-time-value {
+      min-height: 38px !important;
+      height: 38px !important;
+      line-height: 38px !important;
+      text-align: left !important;
+      display: flex !important;
+      align-items: center !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    /* Prevent iOS Safari from auto-zooming and displacing the viewport when focusing inputs */
+    @media screen and (max-width: 767px) {
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    }
+
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, .font-heading { font-family: 'Outfit', sans-serif; }
+    .font-signature {
+      font-family: 'Dancing Script', cursive;
+      font-variant-ligatures: none;
+      -webkit-font-variant-ligatures: none;
+    }
+
+.google-auto-placed {
+      margin: 20px auto !important;
+      text-align: center !important;
+      max-width: 100% !important;
+      clear: both !important;
+    }
+
+    /* Mobile Fit Viewport & Responsive Preview */
+    #invoice-preview-viewport {
+      width: 100%;
+      max-width: 100% !important;
+      position: relative;
+    }
+    #invoice-preview-viewport.is-fit-screen {
+      overflow: hidden !important;
+    }
+    #invoice-preview-viewport.is-scrollable {
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch;
+    }
+    #invoice-preview-container {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-sizing: border-box;
+      box-shadow: 0 4px 25px -4px rgba(0, 0, 0, 0.08);
+      border-radius: 4px;
+      will-change: transform;
+      transform-origin: top center;
+    }
+    #qrcode-container {
+      width: 84px;
+      height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #qrcode-container canvas, #qrcode-container img {
+      width: 100% !important;
+      height: 100% !important;
+      max-width: 100% !important;
+      max-height: 100% !important;
+      object-fit: contain !important;
+      display: block !important;
+      margin: 0 auto !important;
+    }
+
+    /* Hide floating button when virtual keyboard or input is active on mobile */
+    body.input-is-focused #floating-view-btn {
+      opacity: 0 !important;
+      pointer-events: none !important;
+      transform: translateY(20px) scale(0.9) !important;
+    }
+    #floating-view-btn {
+      transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    /* =========================================================================
+       CATEGORY-SPECIFIC AUTHENTIC BILL FORMATS (NO FULL WIDTH - CENTERED WITH SPACE)
+       ========================================================================= */
+
+    /* 1. Retail & Shop Formats */
+    #invoice-preview-container.format-shop-a4 {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 1.5px solid #1e293b !important;
+      border-radius: 4px;
+    }
+    #invoice-preview-container.format-shop-counter {
+      max-width: 620px;
+      margin: 0 auto;
+      border: 1.5px solid #334155 !important;
+      border-radius: 6px;
+    }
+    #invoice-preview-container.format-shop-counter .doc-title-bar {
+      background: #f1f5f9 !important;
+      border-bottom: 2px solid #334155 !important;
+    }
+    #invoice-preview-container.format-shop-corporate {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #0f172a !important;
+      border-radius: 0px !important;
+    }
+    #invoice-preview-container.format-shop-corporate .doc-title-bar {
+      background: #0f172a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-shop-corporate .doc-title-bar h2 {
+      color: #ffffff !important;
+      letter-spacing: 0.12em !important;
+    }
+    #invoice-preview-container.format-shop-corporate .doc-title-bar p {
+      color: #cbd5e1 !important;
+    }
+    #invoice-preview-container.format-shop-corporate thead tr {
+      background: #0f172a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-shop-corporate thead th {
+      color: #ffffff !important;
+    }
+
+    /* 2. Medical & Pharmacy Formats */
+    #invoice-preview-container.format-med-chemist {
+      max-width: 720px;
+      margin: 0 auto;
+      border: 2px solid #0f766e !important;
+      border-radius: 4px;
+    }
+    #invoice-preview-container.format-med-chemist .doc-title-bar {
+      background: #f0fdfa !important;
+      border-bottom: 2px solid #0f766e !important;
+    }
+    #invoice-preview-container.format-med-chemist #prev-doc-type {
+      color: #0f766e !important;
+    }
+    #invoice-preview-container.format-med-chemist thead tr {
+      background: #0f766e !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-med-chemist thead th {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-med-chemist #prev-grand-total {
+      color: #0f766e !important;
+    }
+
+    #invoice-preview-container.format-med-hospital {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #1e3a8a !important;
+      border-radius: 0px;
+    }
+    #invoice-preview-container.format-med-hospital .doc-title-bar {
+      background: #1e3a8a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-med-hospital .doc-title-bar h2,
+    #invoice-preview-container.format-med-hospital .doc-title-bar p {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-med-hospital thead tr {
+      background: #1e3a8a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-med-hospital thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-med-lab {
+      max-width: 680px;
+      margin: 0 auto;
+      border: 1.5px solid #4338ca !important;
+      border-radius: 6px;
+    }
+    #invoice-preview-container.format-med-lab .doc-title-bar {
+      background: #eef2ff !important;
+      border-bottom: 1.5px solid #4338ca !important;
+    }
+    #invoice-preview-container.format-med-lab #prev-doc-type {
+      color: #4338ca !important;
+    }
+    #invoice-preview-container.format-med-lab thead tr {
+      background: #4338ca !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-med-lab thead th {
+      color: #ffffff !important;
+    }
+
+    /* 3. Restaurant Formats */
+    /* Format 1: Narrow Thermal POS Slip (80mm) - Authentic Real Restaurant Receipt */
+    #invoice-preview-container.format-rest-thermal {
+      max-width: 380px !important;
+      width: 100% !important;
+      margin: 0 auto !important;
+      font-family: 'Courier New', Courier, ui-monospace, Menlo, Monaco, Consolas, monospace !important;
+      border: 2px dashed #d97706 !important;
+      border-radius: 0px !important;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12) !important;
+      padding: 12px 14px !important;
+      background: #ffffff !important;
+      box-sizing: border-box !important;
+    }
+    #invoice-preview-container.format-rest-thermal .doc-title-bar {
+      background: #fffbeb !important;
+      border-bottom: 2px dashed #d97706 !important;
+      padding: 6px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #prev-doc-type {
+      color: #b45309 !important;
+      font-size: 15px !important;
+      letter-spacing: 0.1em;
+    }
+    #invoice-preview-container.format-rest-thermal .sec-hide-btn,
+    #invoice-preview-container.format-rest-thermal .col-hide-btn {
+      display: none !important;
+    }
+    /* Header Stack & Center */
+    #invoice-preview-container.format-rest-thermal #sec-invoice-header {
+      display: flex !important;
+      flex-direction: column !important;
+      border-bottom: 1.5px dashed #d97706 !important;
+      padding-bottom: 8px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-invoice-header > div {
+      width: 100% !important;
+      border-left: none !important;
+      border-right: none !important;
+      padding: 2px 0 !important;
+      text-align: center !important;
+    }
+    #invoice-preview-container.format-rest-thermal #prev-seller-name {
+      text-align: center !important;
+      font-size: 16px !important;
+      letter-spacing: 0.05em !important;
+    }
+    #invoice-preview-container.format-rest-thermal #prev-seller-tagline,
+    #invoice-preview-container.format-rest-thermal #prev-seller-address,
+    #invoice-preview-container.format-rest-thermal #prev-seller-phone,
+    #invoice-preview-container.format-rest-thermal #prev-seller-gstin-box {
+      text-align: center !important;
+      font-size: 10px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-billed-to {
+      display: flex !important;
+      flex-direction: column !important;
+      border-bottom: 1.5px dashed #d97706 !important;
+      padding: 6px 4px !important;
+      background: #fffbeb !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-billed-to > div {
+      width: 100% !important;
+      text-align: left !important;
+    }
+    /* Hide S.No and HSN Columns for clean 80mm slip */
+    #invoice-preview-container.format-rest-thermal #th-sno,
+    #invoice-preview-container.format-rest-thermal .td-sno,
+    #invoice-preview-container.format-rest-thermal #th-hsn,
+    #invoice-preview-container.format-rest-thermal .td-hsn {
+      display: none !important;
+    }
+    #invoice-preview-container.format-rest-thermal thead tr {
+      background: #fef3c7 !important;
+      color: #92400e !important;
+      border-top: 1px dashed #d97706 !important;
+      border-bottom: 1px dashed #d97706 !important;
+    }
+    #invoice-preview-container.format-rest-thermal thead th {
+      color: #92400e !important;
+      padding: 4px 4px !important;
+      font-size: 10px !important;
+    }
+    #invoice-preview-container.format-rest-thermal tbody td {
+      padding: 4px 4px !important;
+      font-size: 11px !important;
+    }
+    #invoice-preview-container.format-rest-thermal .td-desc {
+      width: 52% !important;
+      max-width: 190px !important;
+      word-break: break-word !important;
+    }
+    #invoice-preview-container.format-rest-thermal .td-qty {
+      width: 14% !important;
+      text-align: center !important;
+    }
+    #invoice-preview-container.format-rest-thermal .td-rate {
+      width: 16% !important;
+      text-align: right !important;
+    }
+    #invoice-preview-container.format-rest-thermal .td-amount {
+      width: 18% !important;
+      text-align: right !important;
+      font-weight: bold !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-amount-in-words {
+      border-top: 1px dashed #d97706 !important;
+      border-bottom: 1px dashed #d97706 !important;
+      padding: 4px 4px !important;
+      background: #fffbeb !important;
+    }
+    /* Bottom Ledger: Stack Calculations First (Full-Width), then UPI QR & Terms below */
+    #invoice-preview-container.format-rest-thermal #sec-bottom-ledger {
+      display: flex !important;
+      flex-direction: column-reverse !important;
+      border-bottom: 2px dashed #d97706 !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-bottom-left,
+    #invoice-preview-container.format-rest-thermal #sec-bottom-right {
+      width: 100% !important;
+      border-left: none !important;
+      border-right: none !important;
+      padding: 6px 0 !important;
+    }
+    #invoice-preview-container.format-rest-thermal #prev-grand-total {
+      color: #b45309 !important;
+      font-size: 17px !important;
+      border-top: 2px dashed #d97706 !important;
+      padding-top: 3px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #upi-payment-block {
+      border: 1px dashed #d97706 !important;
+      background: #fffbeb !important;
+      margin-top: 8px !important;
+      padding: 8px !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    #invoice-preview-container.format-rest-thermal #upi-payment-block > .flex {
+      flex-direction: column !important;
+      align-items: center !important;
+      text-align: center !important;
+      gap: 6px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #qrcode-container {
+      margin: 0 auto !important;
+    }
+    #invoice-preview-container.format-rest-thermal #terms-conditions-block {
+      text-align: center !important;
+      padding: 6px 0 !important;
+      border-top: 1px dashed #d97706 !important;
+      margin-top: 6px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-signatory-block {
+      text-align: center !important;
+      padding-top: 6px !important;
+      border-top: 1px dashed #d97706 !important;
+      margin-top: 6px !important;
+    }
+    #invoice-preview-container.format-rest-thermal #sec-signatory-block .font-signature {
+      text-align: center !important;
+      justify-content: center !important;
+    }
+
+    /* Format 2: Dining Guest Check */
+    #invoice-preview-container.format-rest-dining {
+      max-width: 540px;
+      margin: 0 auto;
+      border: 2px solid #881337 !important;
+      border-radius: 8px !important;
+    }
+    #invoice-preview-container.format-rest-dining .doc-title-bar {
+      background: #fff1f2 !important;
+      border-bottom: 2px solid #881337 !important;
+    }
+    #invoice-preview-container.format-rest-dining #prev-doc-type {
+      color: #881337 !important;
+    }
+    #invoice-preview-container.format-rest-dining thead tr {
+      background: #881337 !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rest-dining thead th {
+      color: #ffffff !important;
+    }
+
+    /* Format 3: Fine Dine Tax Invoice */
+    #invoice-preview-container.format-rest-taxinv {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 1.5px solid #c2410c !important;
+      border-radius: 4px;
+    }
+    #invoice-preview-container.format-rest-taxinv .doc-title-bar {
+      background: #fff7ed !important;
+      border-bottom: 2px solid #c2410c !important;
+    }
+    #invoice-preview-container.format-rest-taxinv #prev-doc-type {
+      color: #c2410c !important;
+    }
+    #invoice-preview-container.format-rest-taxinv thead tr {
+      background: #c2410c !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rest-taxinv thead th {
+      color: #ffffff !important;
+    }
+
+    /* 4. Hotel & Stay Formats */
+    #invoice-preview-container.format-hotel-resort {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #1e3a8a !important;
+    }
+    #invoice-preview-container.format-hotel-resort .doc-title-bar {
+      background: #1e3a8a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-hotel-resort .doc-title-bar h2,
+    #invoice-preview-container.format-hotel-resort .doc-title-bar p {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-hotel-resort thead tr {
+      background: #1e3a8a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-hotel-resort thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-hotel-homestay {
+      max-width: 660px;
+      margin: 0 auto;
+      border: 1.5px solid #92400e !important;
+      border-radius: 8px;
+    }
+    #invoice-preview-container.format-hotel-homestay .doc-title-bar {
+      background: #fef3c7 !important;
+      border-bottom: 1.5px solid #92400e !important;
+    }
+    #invoice-preview-container.format-hotel-homestay #prev-doc-type {
+      color: #92400e !important;
+    }
+    #invoice-preview-container.format-hotel-homestay thead tr {
+      background: #92400e !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-hotel-homestay thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-hotel-express {
+      max-width: 580px;
+      margin: 0 auto;
+      border: 1.5px solid #334155 !important;
+    }
+    #invoice-preview-container.format-hotel-express .doc-title-bar {
+      background: #f8fafc !important;
+      border-bottom: 1.5px solid #334155 !important;
+    }
+
+    /* 5. Rent (HRA) Formats */
+    #invoice-preview-container.format-rent-hra {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #047857 !important;
+      border-radius: 4px;
+    }
+    #invoice-preview-container.format-rent-hra .doc-title-bar {
+      background: #064e3b !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-hra .doc-title-bar h2,
+    #invoice-preview-container.format-rent-hra .doc-title-bar p {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-hra thead tr {
+      background: #047857 !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-hra thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-rent-monthly {
+      max-width: 640px;
+      margin: 0 auto;
+      border: 1.5px solid #065f46 !important;
+      border-radius: 8px;
+    }
+    #invoice-preview-container.format-rent-monthly .doc-title-bar {
+      background: #ecfdf5 !important;
+      border-bottom: 1.5px solid #065f46 !important;
+    }
+    #invoice-preview-container.format-rent-monthly #prev-doc-type {
+      color: #065f46 !important;
+    }
+    #invoice-preview-container.format-rent-monthly thead tr {
+      background: #065f46 !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-monthly thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-rent-commercial {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #1e293b !important;
+    }
+    #invoice-preview-container.format-rent-commercial .doc-title-bar {
+      background: #1e293b !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-commercial .doc-title-bar h2,
+    #invoice-preview-container.format-rent-commercial .doc-title-bar p {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-commercial thead tr {
+      background: #1e293b !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-rent-commercial thead th {
+      color: #ffffff !important;
+    }
+
+    /* 6. Tuition Fee Formats */
+    #invoice-preview-container.format-tuition-coaching {
+      max-width: 740px;
+      margin: 0 auto;
+      border: 2px solid #3730a3 !important;
+      border-radius: 4px;
+    }
+    #invoice-preview-container.format-tuition-coaching .doc-title-bar {
+      background: #3730a3 !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-coaching .doc-title-bar h2,
+    #invoice-preview-container.format-tuition-coaching .doc-title-bar p {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-coaching thead tr {
+      background: #3730a3 !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-coaching thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-tuition-tutor {
+      max-width: 600px;
+      margin: 0 auto;
+      border: 1.5px solid #4338ca !important;
+      border-radius: 8px;
+    }
+    #invoice-preview-container.format-tuition-tutor .doc-title-bar {
+      background: #eef2ff !important;
+      border-bottom: 1.5px solid #4338ca !important;
+    }
+    #invoice-preview-container.format-tuition-tutor #prev-doc-type {
+      color: #4338ca !important;
+    }
+    #invoice-preview-container.format-tuition-tutor thead tr {
+      background: #4338ca !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-tutor thead th {
+      color: #ffffff !important;
+    }
+
+    #invoice-preview-container.format-tuition-school {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 2px solid #0f172a !important;
+    }
+    #invoice-preview-container.format-tuition-school .doc-title-bar {
+      background: #0f172a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-school .doc-title-bar h2,
+    #invoice-preview-container.format-tuition-school .doc-title-bar p {
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-school thead tr {
+      background: #0f172a !important;
+      color: #ffffff !important;
+    }
+    #invoice-preview-container.format-tuition-school thead th {
+      color: #ffffff !important;
+    }
+
+    /* Fallback / Legacy Format Aliases */
+    #invoice-preview-container.format-modern { max-width: 760px; margin: 0 auto; border: 1.5px solid #1e293b !important; }
+    #invoice-preview-container.format-classic { max-width: 620px; margin: 0 auto; border: 2px solid #0f172a !important; }
+    #invoice-preview-container.format-executive { max-width: 760px; margin: 0 auto; border: 2px solid #1e3a8a !important; }
+    #invoice-preview-container.format-minimal { max-width: 620px; margin: 0 auto; border: 1px solid #000000 !important; }
+
+    /* Table Columns Visibility Customizer */
+    #invoice-preview-container.hide-col-sno #th-sno,
+    #invoice-preview-container.hide-col-sno .td-sno {
+      display: none !important;
+    }
+    #invoice-preview-container.hide-col-hsn #th-hsn,
+    #invoice-preview-container.hide-col-hsn .td-hsn,
+    #invoice-preview-container.hide-hsn-col #th-hsn,
+    #invoice-preview-container.hide-hsn-col .td-hsn {
+      display: none !important;
+    }
+    #invoice-preview-container.hide-col-qty #th-qty,
+    #invoice-preview-container.hide-col-qty .td-qty {
+      display: none !important;
+    }
+    #invoice-preview-container.hide-col-rate #th-rate,
+    #invoice-preview-container.hide-col-rate .td-rate {
+      display: none !important;
+    }
+
+    .col-hide-btn {
+      display: inline-block;
+      opacity: 0;
+      margin-left: 3px;
+      font-size: 9px;
+      color: #94a3b8;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 0 2px;
+      line-height: 1;
+      transition: opacity 0.15s ease, color 0.15s ease;
+      vertical-align: middle;
+    }
+    .group\/th:hover .col-hide-btn {
+      opacity: 1;
+    }
+    .col-hide-btn:hover {
+      color: #ef4444;
+    }
+
+    /* Quick Hover Section Hide Button */
+    .sec-hide-btn {
+      position: absolute;
+      top: 2px;
+      right: 2px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      color: #64748b;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+      z-index: 10;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    }
+    .group\/sec:hover .sec-hide-btn {
+      opacity: 1;
+    }
+    .sec-hide-btn:hover {
+      background: #fee2e2;
+      color: #dc2626;
+      border-color: #fca5a5;
+    }
+
+    /* Direct WYSIWYG Editable Fields in Preview */
+    .editable-field {
+      border-radius: 4px;
+      transition: background-color 0.15s ease, box-shadow 0.15s ease;
+      cursor: text;
+    }
+    .editable-field:hover {
+      background-color: rgba(16, 185, 129, 0.08) !important;
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.35) !important;
+    }
+    .editable-field:focus {
+      outline: none !important;
+      background-color: rgba(16, 185, 129, 0.12) !important;
+      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.65) !important;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        transition: none !important;
+        -webkit-transition: none !important;
+        animation: none !important;
+      }
+      html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      /* Hide all non-printable UI elements cleanly with display:none */
+      header, footer, nav, section, .no-print, #col-main-form,
+      .ad-banner-slot, .adsbygoogle, #floating-view-btn, .lg\:hidden,
+      #logo-maker-modal, #quick-items-modal, #custom-template-modal,
+      #website-share-modal, #bill-share-modal, #download-toast, #mobile-nav-drawer,
+      button, input, select, textarea, datalist {
+        display: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      main, #tool-section, #col-main-preview {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      /* Strip paper mat container */
+      #invoice-preview-viewport {
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        overflow: visible !important;
+        display: block !important;
+        contain: none !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+      }
+      /* Real Indian Tax Invoice sheet: spans full printable A4 page with crisp authentic dark border */
+      #invoice-preview-container,
+      #invoice-preview-container[class*="format-"],
+      div#invoice-preview-container {
+        display: flex !important;
+        flex-direction: column !important;
+        margin: 6mm auto !important;
+        padding: 6mm 8mm !important;
+        width: 190mm !important;
+        max-width: 190mm !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+        transform-origin: initial !important;
+        -webkit-transform-origin: initial !important;
+        box-shadow: none !important;
+        border: 1.5px solid #0f172a !important;
+        border-radius: 0 !important;
+        background: #ffffff !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+        overflow: visible !important;
+      }
+      #invoice-preview-container #sec-bottom-ledger {
+        margin-top: auto !important;
+      }
+      /* Thermal POS slip format override */
+      #invoice-preview-container.format-rest-thermal {
+        max-width: 380px !important;
+        width: 380px !important;
+        min-height: auto !important;
+        border: 1.5px dashed #0f172a !important;
+        padding: 8px !important;
+        margin: 0 auto !important;
+        display: block !important;
+      }
+      #invoice-preview-container table,
+      #invoice-preview-container tr,
+      #invoice-preview-container td,
+      #invoice-preview-container th,
+      #sec-invoice-header,
+      #sec-billed-to,
+      #sec-bottom-ledger,
+      #upi-payment-block {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .editable-field, .editable-field:hover, .editable-field:focus {
+        background: transparent !important;
+        box-shadow: none !important;
+        outline: none !important;
+      }
+    }

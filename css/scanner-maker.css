@@ -1,0 +1,122 @@
+html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    @media screen and (max-width: 767px) {
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    }
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, .font-heading { font-family: 'Outfit', sans-serif; }
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        transition: none !important;
+        -webkit-transition: none !important;
+        animation: none !important;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      /* Hide all non-printable UI elements cleanly with display:none */
+      header, footer, nav, section, .no-print, #col-form,
+      .ad-banner-slot, .adsbygoogle, #floating-view-btn, .lg\:hidden,
+      #website-share-modal, #download-toast, #mobile-nav-drawer,
+      button, input, select, textarea, datalist {
+        display: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      main {
+        display: block !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+      }
+      #col-preview {
+        display: flex !important;
+        width: 100% !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: auto !important;
+      }
+      #col-form {
+        display: none !important;
+      }
+      #standee-print-card {
+        box-shadow: none !important;
+        width: 100% !important;
+        max-width: 165mm !important;
+        margin: 10mm auto !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+    }
+
+    /* Standee Custom Formats */
+    #standee-print-card.standee-fmt-sticker {
+      max-width: 340px !important;
+      border-radius: 1.5rem !important;
+    }
+    #standee-print-card.standee-fmt-sticker #standee-header-bg {
+      padding: 1.25rem 1rem 1rem !important;
+    }
+    #standee-print-card.standee-fmt-sticker #card-logo-wrapper {
+      width: 3.25rem !important;
+      height: 3.25rem !important;
+      margin-bottom: 0.5rem !important;
+    }
+    #standee-print-card.standee-fmt-sticker #prev-shop-name {
+      font-size: 1.15rem !important;
+    }
+    #standee-print-card.standee-fmt-sticker .standee-body-box {
+      padding: 1.25rem 1rem !important;
+    }
+
+    #standee-print-card.standee-fmt-minimal {
+      border-width: 3px !important;
+    }
+    #standee-print-card.standee-fmt-minimal #standee-header-bg {
+      background: #ffffff !important;
+      color: #0f172a !important;
+      border-bottom: 2px solid #e2e8f0 !important;
+    }
+    #standee-print-card.standee-fmt-minimal #prev-shop-tagline {
+      color: #64748b !important;
+    }
+    #standee-print-card.standee-fmt-minimal .standee-badge-box {
+      background: #f1f5f9 !important;
+      color: #334155 !important;
+      border: 1px solid #cbd5e1 !important;
+    }
+
+    body.input-is-focused #floating-view-btn {
+      opacity: 0 !important;
+      pointer-events: none !important;
+      transform: translateY(20px) scale(0.9) !important;
+    }
+    #floating-view-btn {
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
